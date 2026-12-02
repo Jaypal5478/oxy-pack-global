@@ -1,5 +1,21 @@
 /* OXY PACK GLOBAL — site scripts */
 (function () {
+  // Analytics: send an event to Google Analytics when the Google tag is on the page
+  function track(name, params) {
+    if (typeof window.gtag === 'function') window.gtag('event', name, params || {});
+  }
+  // Count calls, WhatsApp chats and emails as leads (button location helps compare CTAs)
+  document.addEventListener('click', function (ev) {
+    var a = ev.target.closest && ev.target.closest('a[href]');
+    if (!a) return;
+    var href = a.getAttribute('href');
+    var where = a.closest('.mbar') ? 'mobile_bar' : a.closest('.wa-float') ? 'floating_button'
+      : a.closest('header, .topbar') ? 'header' : a.closest('footer') ? 'footer' : 'page';
+    if (href.indexOf('tel:') === 0) track('generate_lead', { method: 'phone', link_location: where });
+    else if (href.indexOf('https://wa.me/') === 0) track('generate_lead', { method: 'whatsapp', link_location: where });
+    else if (href.indexOf('mailto:') === 0) track('generate_lead', { method: 'email', link_location: where });
+  });
+
   // Mobile menu
   var btn = document.querySelector('.menu-btn');
   var nav = document.getElementById('mobile-nav');
@@ -88,6 +104,7 @@
       var submit = form.querySelector('button[type="submit"]');
       err.style.display = 'none';
       submit.disabled = true;
+      var label = submit.textContent;
       submit.textContent = 'Sending…';
       var data = {};
       new FormData(form).forEach(function (v, k) { data[k] = v; });
@@ -99,11 +116,13 @@
         if (res && (res.success === true || res.success === 'true')) {
           form.style.display = 'none';
           document.getElementById('form-ok').classList.add('show');
+          var subj = form.querySelector('input[name="_subject"]');
+          track('generate_lead', { method: 'quote_form', form_name: subj ? subj.value : 'quote form' });
         } else { throw new Error('failed'); }
       }).catch(function () {
         err.style.display = 'block';
         submit.disabled = false;
-        submit.textContent = 'Submit enquiry →';
+        submit.textContent = label;
       });
     });
   }

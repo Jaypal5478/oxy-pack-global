@@ -335,6 +335,20 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--green-500);outli
 .site-footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
 .site-footer a{color:#C9D3E6;text-decoration:none}.site-footer a:hover{color:#fff}
 .site-footer .brand span{color:#fff;font-size:20px}.site-footer .brand b{color:var(--green-200)}
+/* Footer: brand + 4 link columns; headings line up with the middle of the 50px logo */
+.site-footer .foot-grid{grid-template-columns:1.35fr 0.85fr 1.2fr 1fr 1.25fr;gap:40px}
+.site-footer .foot-grid > div > h2{margin-top:14px}
+.site-footer .foot-grid address{line-height:1.6}
+@media (max-width:1100px){
+  .site-footer .foot-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:40px 32px}
+  .site-footer .foot-grid > div:first-child{grid-column:1/-1;max-width:520px}
+}
+@media (max-width:760px){
+  .site-footer .foot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:420px){
+  .site-footer .foot-grid{grid-template-columns:minmax(0,1fr);gap:32px}
+}
 .foot-bottom{border-top:1px solid rgba(255,255,255,.12)}
 .foot-bottom .wrap{padding-top:24px;padding-bottom:24px;font-size:13px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .wa-float{position:fixed;right:20px;bottom:20px;width:58px;height:58px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(0,0,0,.25);z-index:60}

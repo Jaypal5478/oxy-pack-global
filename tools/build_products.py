@@ -18,6 +18,7 @@ from products_data import CATEGORIES, PRODUCTS  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://oxypackglobal.com"
 WA = "919624449910"
+WA_TEXT = "Hello%20OXY%20PACK%20GLOBAL%2C%20I%27d%20like%20a%20quote%20for%20packaging."  # pre-filled WhatsApp message
 OUT_DIR = "products"
 CAT = {c["key"]: c for c in CATEGORIES}
 CAT_LABEL = {"corrugated": "Corrugated", "bags": "Paper bags", "cartons": "Cartons & boxes",
@@ -34,8 +35,8 @@ ARROW = ('<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="cu
          'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>')
 DOWN = ('<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" '
         'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>')
-WA_ICON = ('<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" '
-           'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 01-13.5 7.8L3 21l1.2-4.5A9 9 0 1121 12z"/></svg>')
+WA_ICON = ('<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">'
+           '<path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>')
 TICK = ('<span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#2E8424" stroke-width="3" '
         'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span>')
 BOX = ('<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2E8424" stroke-width="2" stroke-linecap="round" '
@@ -94,6 +95,9 @@ def page(path, title, desc, main, lds, image="assets/img/og-image.jpg", band=Tru
     head = f'''<!doctype html>
 <html lang="en">
 <head>
+<!-- Google tag (GA4) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TD7DM3KM"></script>
+<script>window.dataLayer = window.dataLayer || []; function gtag(){{dataLayer.push(arguments);}} gtag('js', new Date());</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title>
@@ -156,7 +160,7 @@ def quote_form(subject, cat_index=None, product=None):
 <span class="ico-circle" style="width:76px;height:76px;margin:0 auto"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#2E8424" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span>
 <h2 style="font-size:30px;margin:20px 0 8px">Thank you — enquiry received.</h2>
 <p style="color:#4A566B">Our team will reply within one business day.</p>
-<a href="https://wa.me/{WA}" target="_blank" rel="noopener" class="btn btn-wa" style="margin-top:24px">{WA_ICON} Need it sooner? WhatsApp us</a>
+<a href="https://wa.me/{WA}?text={WA_TEXT}" target="_blank" rel="noopener" class="btn btn-wa" style="margin-top:24px">{WA_ICON} Need it sooner? WhatsApp us</a>
 </div>
 <form id="quote-form" action="https://formsubmit.co/sales@oxypackglobal.com" method="POST" data-endpoint="https://formsubmit.co/ajax/sales@oxypackglobal.com" style="display:flex;flex-direction:column;gap:20px">
 <div><h2 style="font-size:28px;margin-bottom:6px">Get a free quote</h2><p style="font-size:15px;color:#4A566B">Takes under a minute. Fields marked * are required.</p></div>
@@ -166,7 +170,7 @@ def quote_form(subject, cat_index=None, product=None):
 {hidden_product}
 <div class="f2">
 <div><label for="name">Full name *</label><input id="name" name="name" type="text" autocomplete="name" required></div>
-<div><label for="email">Business email *</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+<div><label for="email">Email *</label><input id="email" name="email" type="email" autocomplete="email" required></div>
 <div><label for="phone">Phone / WhatsApp</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
 <div><label for="country">Country</label><input id="country" name="country" type="text" autocomplete="country-name"></div>
 <div><label for="category">Product category</label><select id="category" name="category">{opts}</select></div>
@@ -369,7 +373,7 @@ def faq_section(items, title, soft=False, eyebrow="FAQ"):
             f'<div class="reveal"><p class="eyebrow">{e(eyebrow)}</p><h2 class="h2">{e(title)}</h2>'
             f'<p class="lead" style="margin-top:16px">Can’t find your answer? Ask our export team — we reply within one business day.</p>'
             f'<div class="btn-row" style="margin-top:28px"><a href="contact.html" class="btn btn-navy" data-quote>Ask a question {ARROW}</a>'
-            f'<a href="https://wa.me/{WA}" target="_blank" rel="noopener" class="btn btn-wa">{WA_ICON} WhatsApp</a></div></div>\n'
+            f'<a href="https://wa.me/{WA}?text={WA_TEXT}" target="_blank" rel="noopener" class="btn btn-wa">{WA_ICON} WhatsApp</a></div></div>\n'
             f'<div class="faq">{rows}</div>\n</div>\n</section>')
 
 
@@ -733,6 +737,166 @@ MARKETS = [
              "Yes. We make a sample for fit, strength and print approval before bulk production starts."),
         ],
     ),
+    dict(
+        slug="usa-canada-paper-packaging", short="USA & Canada",
+        name="USA & Canada", title="Paper Packaging Supplier for USA & Canada | From India",
+        description="Mailer boxes, printed cartons, gift boxes, kraft bags and paper food packaging made in India for importers and brands in the USA and Canada.",
+        h1="Paper packaging for the <em>USA & Canada.</em>",
+        intro="We manufacture custom paper packaging in Gujarat, India for importers, D2C brands, retailers and food service distributors across the USA and Canada — made to your specification and shipped to your port.",
+        hero="assets/img/shipping-port-aerial.jpg",
+        countries=["USA", "Canada"],
+        reasons=[
+            ("Made to your spec",
+             "Your dimensions, board grade, print and quantity — engineered for long sea routes and North American distribution."),
+            ("Built for e-commerce",
+             "Printed mailer boxes, shipping cartons and paper void fill that protect products through parcel networks."),
+            ("Recyclable paper",
+             "Paper and corrugated packaging that helps you meet recyclability and packaging EPR requirements."),
+            ("Samples first",
+             "Approve a physical sample for fit, strength and print before bulk production starts."),
+        ],
+        rules=[
+            "<strong>California:</strong> SB 54 (2022) requires single-use packaging sold in the state to be recyclable or compostable by 2032.",
+            "<strong>Packaging EPR:</strong> Maine, Oregon, Colorado, California and Minnesota have passed extended producer responsibility laws for packaging.",
+            "<strong>New York:</strong> plastic carryout bags have been banned statewide since 2020.",
+            "<strong>Canada:</strong> federal regulations phased in from December 2022 target single-use plastic checkout bags, cutlery, foodservice ware, stir sticks and straws.",
+        ],
+        products=["printed-mailer-boxes", "corrugated-export-cartons", "printed-folding-cartons", "rigid-gift-boxes", "kraft-carry-bags", "kraft-takeaway-boxes"],
+        industries=["Importers & distributors", "E-commerce & D2C brands", "Retail chains", "Food service & QSR", "Cafés & bakeries", "Gifting & jewellery", "Health & beauty", "Fulfilment centres"],
+        testimonials=["Parle", "Nuvela Pharma", "Shubha"],
+        faqs=[
+            ("Do you ship packaging to the USA and Canada?",
+             "Yes. We ship by sea from India's west coast to the main US and Canadian container ports, with the export paperwork handled."),
+            ("Can you make printed mailer boxes for our e-commerce brand?",
+             "Yes. We make die-cut, self-locking mailer boxes printed inside and out from your artwork, sized for your products and parcel networks."),
+            ("Is your packaging recyclable?",
+             "Our boxes, cartons and bags are made from paper and corrugated board. Please confirm recyclability and labelling requirements for your product with your local authority."),
+            ("Can you combine different products in one container?",
+             "Yes. Boxes, cartons, bags and food packaging can be combined into one container to save freight."),
+            ("Can I see a sample before ordering?",
+             "Yes. We make a sample for fit, strength and print approval before bulk production starts."),
+        ],
+    ),
+    dict(
+        slug="uk-europe-paper-packaging", short="UK & Europe",
+        name="UK & Europe", title="Paper Packaging Supplier for UK & Europe | From India",
+        description="Plastic-free corrugated boxes, printed cartons, kraft carry bags, paper food packaging and paper void fill made in India for buyers in the UK and Europe.",
+        h1="Paper packaging for the <em>UK & Europe.</em>",
+        intro="We manufacture plastic-free paper packaging in Gujarat, India for brands, retailers, food service businesses and distributors across the UK and Europe — with FSC®-certified paper and samples before production.",
+        hero="assets/img/paper-packaging-warehouse.jpg",
+        countries=["United Kingdom", "Germany", "Netherlands", "France", "Spain", "Italy"],
+        reasons=[
+            ("Plastic-free by design",
+             "Paper boxes, bags, food packaging and void fill that replace plastic packaging and single-use items."),
+            ("FSC® certified paper",
+             "Certified paper and ISO 9001 processes for buyers with sustainability and quality requirements."),
+            ("Printed for your brand",
+             "Flexo and offset printing from your artwork, with colour matching before production."),
+            ("Export-ready",
+             "Palletised, labelled and documented for customs, shipped to the main UK and European ports."),
+        ],
+        rules=[
+            "<strong>UK:</strong> the Plastic Packaging Tax has applied since 1 April 2022 to plastic packaging containing less than 30% recycled plastic.",
+            "<strong>England:</strong> single-use plastic plates, trays, bowls, cutlery and some polystyrene food and drink containers have been banned since 1 October 2023.",
+            "<strong>EU:</strong> the Single-Use Plastics Directive has restricted items such as plastic cutlery, plates, straws and polystyrene food containers since July 2021.",
+            "<strong>EU:</strong> the Packaging and Packaging Waste Regulation entered into force in February 2025 and applies from August 2026.",
+        ],
+        products=["printed-mailer-boxes", "corrugated-export-cartons", "kraft-carry-bags", "paper-cups", "honeycomb-paper-wrap", "rigid-gift-boxes"],
+        industries=["Retail & fashion", "E-commerce & D2C brands", "Cafés & coffee chains", "Restaurants & takeaways", "Gifting & confectionery", "Cosmetics & personal care", "Importers & wholesalers", "Logistics & fulfilment"],
+        testimonials=["Bikaji", "Shubha", "Gwalia Sweets"],
+        faqs=[
+            ("Do you supply packaging to the UK and EU?",
+             "Yes. We ship by sea from India's west coast to the main UK and European container ports, with the export paperwork handled."),
+            ("Is your packaging plastic-free?",
+             "Yes. We make packaging from paper and corrugated board. Some food packaging uses a lining or coating for grease or liquid resistance — tell us your requirements and we recommend the right option."),
+            ("Do you use FSC-certified paper?",
+             "Yes. We work with FSC®-certified paper and ISO 9001 processes. Tell us if you need certified material for your order."),
+            ("Can you replace plastic void fill and bubble wrap?",
+             "Yes. Honeycomb paper wrap, paper void fill and paper edge protectors protect products in transit without plastic."),
+            ("Can I see a sample before ordering?",
+             "Yes. We make a sample for fit, strength and print approval before bulk production starts."),
+        ],
+    ),
+    dict(
+        slug="west-south-africa-paper-packaging", short="West & South Africa",
+        name="West & South Africa", title="Paper Packaging Supplier for West & South Africa | From India",
+        description="Paper bags, multiwall sacks, corrugated cartons and food packaging made in India for buyers in Nigeria, Ghana, Senegal, Côte d'Ivoire and South Africa.",
+        h1="Paper packaging for <em>West & South Africa.</em>",
+        intro="Africa was our first export market. We supply paper bags, sacks, corrugated cartons and food packaging to retailers, millers, FMCG distributors and food businesses across West and Southern Africa.",
+        hero="assets/img/corrugated-box-open.jpg",
+        countries=["Nigeria", "Ghana", "Senegal", "Côte d'Ivoire", "South Africa"],
+        reasons=[
+            ("Our first export market",
+             "We have shipped to African buyers from our early years and understand the region's requirements."),
+            ("Direct sea routes",
+             "Sailings from India's west coast to Lagos, Tema, Abidjan, Dakar, Durban and Cape Town."),
+            ("Strong for heavy loads",
+             "Multiwall sacks and 5 or 7-ply cartons for flour, cement, feed, FMCG and long inland journeys."),
+            ("Plastic-ban ready",
+             "Kraft carry bags and paper food packaging that replace restricted plastic bags and polystyrene."),
+        ],
+        rules=[
+            "<strong>South Africa:</strong> a compulsory levy on plastic carrier bags has applied since 2004, and extended producer responsibility rules for packaging have applied since May 2021.",
+            "<strong>Nigeria:</strong> Lagos State has moved to ban polystyrene food packs and single-use plastics.",
+            "<strong>Senegal:</strong> a 2020 law bans many single-use plastic products.",
+            "<strong>Cameroon:</strong> non-biodegradable plastic bags have been banned since 2014.",
+        ],
+        products=["kraft-carry-bags", "multiwall-paper-sacks", "corrugated-export-cartons", "heavy-duty-boxes", "sos-grocery-bags", "kraft-takeaway-boxes"],
+        industries=["Supermarkets & retail", "Flour, cement & feed millers", "FMCG distributors", "Restaurants & QSR", "Agriculture & agri-inputs", "Pharmaceuticals", "Cocoa, cashew & produce", "Importers & wholesalers"],
+        testimonials=["Reliance Retail", "Primeseal Straps", "Alpha Crop Care"],
+        faqs=[
+            ("Do you ship to Lagos, Tema and Durban?",
+             "Yes. We ship by sea from India's west coast to the main ports in West and Southern Africa, including Lagos, Tema, Abidjan, Dakar, Durban and Cape Town."),
+            ("Do you make sacks for flour, maize, cement or animal feed?",
+             "Yes. We make 2 to 4-ply multiwall paper sacks for 10–50 kg fills, in valve or open-mouth styles, printed with your brand and product information."),
+            ("Are your paper bags an alternative to plastic bags?",
+             "Yes. Our kraft carry bags and SOS grocery bags are made entirely from paper. Please confirm the requirements for your specific use with your local authority."),
+            ("Can you ship full containers and smaller orders?",
+             "Yes. We ship full container loads and can also arrange smaller shipments, so you can start with a trial order."),
+            ("Can I see a sample before ordering?",
+             "Yes. We make a sample for fit, strength and print approval before bulk production starts."),
+        ],
+    ),
+    dict(
+        slug="australia-nz-paper-packaging", short="Australia & NZ",
+        name="Australia & New Zealand", title="Paper Packaging Supplier for Australia & New Zealand | From India",
+        description="Paper cups, kraft takeaway boxes, bagasse tableware, carry bags, mailer boxes and corrugated cartons made in India for buyers in Australia and New Zealand.",
+        h1="Paper packaging for <em>Australia & New Zealand.</em>",
+        intro="We manufacture plastic-free paper packaging in Gujarat, India for cafés, food service distributors, retailers and e-commerce brands across Australia and New Zealand.",
+        hero="assets/img/kraft-paper-carry-bags.jpg",
+        countries=["Australia", "New Zealand"],
+        reasons=[
+            ("India–Australia ECTA",
+             "The India–Australia Economic Cooperation and Trade Agreement, in force since December 2022, removed Australian import duty on most goods from India."),
+            ("Ready for plastic bans",
+             "Paper cups, bowls, takeaway boxes, straws and bags that replace the single-use plastics being phased out across the region."),
+            ("Printed for your brand",
+             "Printed from your artwork with colour matching, for cafés, food brands and retailers."),
+            ("Samples first",
+             "Approve a physical sample for fit, strength and print before bulk production starts."),
+        ],
+        rules=[
+            "<strong>Australia:</strong> every state and territory has banned lightweight plastic shopping bags.",
+            "<strong>Australia:</strong> states and territories are phasing out single-use plastic items such as straws, cutlery, plates and polystyrene food containers.",
+            "<strong>New Zealand:</strong> single-use plastic shopping bags have been banned since July 2019.",
+            "<strong>New Zealand:</strong> plastic produce bags, plates, bowls, cutlery and straws have been phased out since July 2023.",
+        ],
+        products=["paper-cups", "kraft-takeaway-boxes", "moulded-fibre-tableware", "paper-straws", "kraft-carry-bags", "printed-mailer-boxes"],
+        industries=["Cafés & coffee chains", "Restaurants & QSR", "Food service distributors", "Supermarkets & retail", "E-commerce & D2C brands", "Bakeries & confectionery", "Catering & events", "Importers & wholesalers"],
+        testimonials=["Parle", "Bikaji", "Vijay Mamra"],
+        faqs=[
+            ("Do you ship to Sydney, Melbourne and Auckland?",
+             "Yes. We ship by sea from India's west coast to the main Australian and New Zealand container ports, with the export paperwork handled."),
+            ("Do you have paper alternatives to banned single-use plastics?",
+             "Yes. We make paper cups, bowls, kraft takeaway boxes, bagasse plates and containers, paper straws and paper carry bags. Please confirm the requirements for your specific product with your local authority."),
+            ("Does the India–Australia trade agreement apply to packaging?",
+             "The ECTA removed Australian import duty on most goods from India. Check the duty and rules of origin for your exact product with your customs broker."),
+            ("Can you print our café or brand logo?",
+             "Yes. We print cups, boxes and bags from your artwork and match your brand colours before production."),
+            ("Can I see a sample before ordering?",
+             "Yes. We make a sample for fit, strength and print approval before bulk production starts."),
+        ],
+    ),
 ]
 
 
@@ -849,7 +1013,7 @@ def build_export():
 <span class="pill">Export packaging partner · Since 2017</span>
 <h1 style="margin-top:22px">Paper packaging from India, <em>shipped to your port.</em></h1>
 <p>We manufacture custom paper packaging in Rajkot, India and export it to businesses in 20+ countries — with samples first, quality checks before loading, and the export paperwork handled.</p>
-<div class="btn-row" style="margin-top:32px"><a href="#quote" class="btn btn-green">Get a free export quote {ARROW}</a><a href="https://wa.me/{WA}" class="btn btn-ghost" target="_blank" rel="noopener">{WA_ICON} Talk to export sales</a></div>
+<div class="btn-row" style="margin-top:32px"><a href="#quote" class="btn btn-green">Get a free export quote {ARROW}</a><a href="https://wa.me/{WA}?text={WA_TEXT}" class="btn btn-ghost" target="_blank" rel="noopener">{WA_ICON} Talk to export sales</a></div>
 {TRUST_ROW}
 </div>
 </section>
@@ -955,7 +1119,7 @@ def build_guide(g):
 <div class="info-card grid-lines"><h2 style="color:#fff;font-size:20px;margin-bottom:10px">Need packaging quoted?</h2>
 <p style="color:#D3DBEA;font-size:15px;line-height:1.6;margin-bottom:20px">Send your size, quantity and destination. We reply within one business day.</p>
 <a href="#quote" class="btn btn-green" style="width:100%;justify-content:center">Get a free quote</a>
-<a href="https://wa.me/{WA}" target="_blank" rel="noopener" class="btn btn-outline-light" style="width:100%;justify-content:center;margin-top:10px">{WA_ICON} WhatsApp us</a></div>
+<a href="https://wa.me/{WA}?text={WA_TEXT}" target="_blank" rel="noopener" class="btn btn-outline-light" style="width:100%;justify-content:center;margin-top:10px">{WA_ICON} WhatsApp us</a></div>
 </aside>
 </div>
 </section>
@@ -1017,7 +1181,7 @@ def build_guides_index():
 <section class="sec sec-soft"><div class="wrap" style="text-align:center">
 <h2 class="h2">Have a packaging question we haven't covered?</h2>
 <p class="lead" style="margin:16px auto 28px;max-width:640px">Our export team answers buyer questions every day. Ask us anything — we reply within one business day.</p>
-<div class="btn-row" style="justify-content:center"><a href="contact.html" class="btn btn-green" data-quote>Ask our team {ARROW}</a><a href="https://wa.me/{WA}" target="_blank" rel="noopener" class="btn btn-wa">{WA_ICON} WhatsApp</a></div>
+<div class="btn-row" style="justify-content:center"><a href="contact.html" class="btn btn-green" data-quote>Ask our team {ARROW}</a><a href="https://wa.me/{WA}?text={WA_TEXT}" target="_blank" rel="noopener" class="btn btn-wa">{WA_ICON} WhatsApp</a></div>
 </div></section>'''
     lds = [crumbs_ld(links), ld({"@context": "https://schema.org", "@type": "ItemList", "name": "Packaging buyer guides",
                                  "itemListElement": [{"@type": "ListItem", "position": i, "url": SITE + "/" + guide_url(g), "name": g["h1"]}
@@ -1041,7 +1205,7 @@ def home_guides_section():
 
 # ---------- updates to hand-written pages ----------
 def update_root_pages():
-    for name in ["index.html", "about.html", "industries.html", "contact.html", "404.html"]:
+    for name in ["index.html", "about.html", "industries.html", "contact.html", "404.html", "corrugated-box-manufacturer-rajkot.html", "packaging-box-manufacturer-india.html"]:
         s = read(name)
         s = FOOTER_RE.sub(lambda m: FOOTER_PRODUCTS, s)
         write(name, s)
@@ -1090,7 +1254,7 @@ def update_home():
 <div class="info-card grid-lines">
 <dl style="margin:0">
 <dt>Email</dt><dd><a href="mailto:sales@oxypackglobal.com">sales@oxypackglobal.com</a></dd>
-<dt>Phone / WhatsApp</dt><dd><a href="tel:+919624449910">+91 96244 49910</a> · <a href="https://wa.me/{WA}" target="_blank" rel="noopener">Chat on WhatsApp</a></dd>
+<dt>Phone / WhatsApp</dt><dd><a href="tel:+919624449910">+91 96244 49910</a> · <a href="https://wa.me/{WA}?text={WA_TEXT}" target="_blank" rel="noopener">Chat on WhatsApp</a></dd>
 <dt>Hours</dt><dd style="margin-bottom:0">Mon–Sat, 9:30–18:30 IST</dd>
 </dl>
 </div>
@@ -1123,7 +1287,7 @@ def write_sitemap():
     today = date.today().isoformat()
     urls = [("", "1.0"), ("products.html", "0.9")] + [(cat_url(c), "0.8") for c in CATEGORIES] + \
            [(prod_url(p), "0.7") for p in PRODUCTS] + [("export.html", "0.9")] + [(market_url(m), "0.8") for m in MARKETS] + [("guides.html", "0.7")] + \
-           [(guide_url(g), "0.7") for g in GUIDES] + [("about.html", "0.6"), ("industries.html", "0.6"), ("contact.html", "0.8")]
+           [(guide_url(g), "0.7") for g in GUIDES] + [("corrugated-box-manufacturer-rajkot.html", "0.8"), ("packaging-box-manufacturer-india.html", "0.8"), ("about.html", "0.6"), ("industries.html", "0.6"), ("contact.html", "0.8")]
     body = "\n".join(f"  <url><loc>{SITE}/{u}</loc><lastmod>{today}</lastmod><changefreq>monthly</changefreq><priority>{pr}</priority></url>"
                      for u, pr in urls)
     write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{body}\n</urlset>\n')
