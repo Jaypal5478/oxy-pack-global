@@ -537,3 +537,16 @@ a.soft-card:hover{border-color:var(--green-500);color:inherit}
 .lb img{max-width:100%;max-height:82vh;width:auto;height:auto;border-radius:var(--radius);background:#fff;margin:0 auto}
 .lb figcaption{color:#fff;font-weight:600;margin-top:14px;font-size:15px}
 .lb-close{position:absolute;top:-14px;right:-14px;width:40px;height:40px;border-radius:50%;border:0;background:#fff;color:var(--navy-800);font-size:22px;line-height:1;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+/* Box weight estimator / quote brief builder (guides) */
+.brief-tool{margin-top:24px;border:1px solid var(--line-2);border-radius:var(--radius);background:var(--soft);padding:24px;display:flex;flex-direction:column;gap:20px}
+.bt-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.bt-grid label{font-size:13px;margin-bottom:6px}
+.bt-grid input,.bt-grid select{padding:11px 12px}
+.bt-out{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.bt-out div{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.bt-out span{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.bt-out b{font-family:var(--font-head);font-size:19px;color:var(--navy-800);font-variant-numeric:tabular-nums}
+.prose .brief-tool .bt-note{font-size:13px;color:var(--muted);margin:0}
+.brief-tool .btn{align-self:flex-start}
+@media (max-width:1000px){.bt-grid,.bt-out{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.bt-grid,.bt-out{grid-template-columns:minmax(0,1fr)}.brief-tool{padding:18px}.brief-tool .btn{align-self:stretch;justify-content:center}}

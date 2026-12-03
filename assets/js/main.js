@@ -85,6 +85,52 @@
     });
   });
 
+  // Box weight estimator + quote brief builder (guide pages with [data-brief-tool])
+  document.querySelectorAll('[data-brief-tool]').forEach(function (tool) {
+    var f = function (k) { return tool.querySelector('[data-bt="' + k + '"]'); };
+    var out = function (k) { return tool.querySelector('[data-bt-out="' + k + '"]'); };
+    var num = function (k) { var v = parseFloat(f(k).value); return isFinite(v) && v > 0 ? v : 0; };
+    var fmt = function (n) { return Math.round(n).toLocaleString('en-IN'); };
+    var state = {};
+    function calc() {
+      var l = num('l'), w = num('w'), h = num('h'), ply = parseInt(f('ply').value, 10), gsm = num('gsm');
+      var qty = num('qty'), rate = num('rate');
+      var liners = (ply + 1) / 2, flutes = (ply - 1) / 2;
+      var sheetL = 2 * (l + w) + 35, sheetW = h + w;
+      var area = sheetL * sheetW / 1e6;
+      var grams = area * (liners * gsm + flutes * 120 * 1.4);
+      state = { l: l, w: w, h: h, ply: ply, gsm: gsm, qty: qty, print: f('print').value, grams: grams };
+      var ok = l && w && h;
+      out('sheet').textContent = ok ? fmt(sheetL) + ' x ' + fmt(sheetW) + ' mm' : 'enter all three sizes';
+      out('weight').textContent = ok ? 'about ' + fmt(grams) + ' g' : '–';
+      out('total').textContent = ok && qty ? 'about ' + fmt(grams * qty / 1000) + ' kg' : '–';
+      out('cost').textContent = ok && rate ? 'about ₹' + (grams / 1000 * rate).toFixed(2) : 'enter a rate';
+    }
+    tool.addEventListener('input', calc);
+    tool.addEventListener('change', calc);
+    calc();
+    var apply = tool.querySelector('[data-bt-apply]');
+    var msgEl = document.getElementById('message');
+    if (apply && msgEl) {
+      apply.addEventListener('click', function () {
+        msgEl.value = 'Corrugated box quote request\n' +
+          'Size (internal): ' + state.l + ' x ' + state.w + ' x ' + state.h + ' mm\n' +
+          'Ply: ' + state.ply + ' ply, liner paper ' + state.gsm + ' GSM\n' +
+          'Printing: ' + state.print + '\n' +
+          'Quantity: ' + (state.qty ? state.qty.toLocaleString('en-IN') : 'to confirm') + ' boxes\n' +
+          'Estimated board weight: about ' + Math.round(state.grams) + ' g per box\n';
+        var qtyEl = document.getElementById('quantity');
+        if (qtyEl && state.qty && !qtyEl.value) qtyEl.value = state.qty.toLocaleString('en-IN') + ' boxes';
+        var catEl = document.getElementById('category');
+        if (catEl) catEl.selectedIndex = 0;
+        track('select_content', { content_type: 'brief_tool', item_id: location.pathname });
+        var q = document.getElementById('quote');
+        if (q) q.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        setTimeout(function () { var n = document.getElementById('name'); if (n) n.focus({ preventScroll: true }); }, 600);
+      });
+    }
+  });
+
   // Quote form (FormSubmit AJAX endpoint)
   var form = document.getElementById('quote-form');
   // Prefill from a product card link (?product=...&cat=...)

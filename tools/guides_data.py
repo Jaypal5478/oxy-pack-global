@@ -237,4 +237,118 @@ GUIDES = [
         ],
         related=["corrugated-export-cartons", "heavy-duty-boxes", "printed-mailer-boxes", "paper-edge-protectors"],
     ),
+    dict(
+        slug="corrugated-box-price-india",
+        title="Corrugated Box Price in India: What Decides the Cost",
+        description="How corrugated box prices are worked out in India: paper GSM and BF, ply, size, printing and quantity. Includes a box weight estimator and quote checklist.",
+        h1="Corrugated Box Price in India: What Decides the Cost per Box",
+        intro="Two suppliers can quote very different prices for what looks like the same box. This guide explains how corrugated box prices are built up in India, how to estimate the board weight of your own box, and how to ask for quotes you can compare fairly.",
+        read_time=8,
+        date="2026-12-03",
+        body="""
+<h2>How corrugated boxes are priced in India</h2>
+<p>Most corrugated box manufacturers in India quote in one of two ways.</p>
+<ul>
+<li><strong>Price per piece.</strong> A fixed price for each finished box, usually for a stated quantity. This is the easiest way to compare suppliers and budget your packaging cost per product.</li>
+<li><strong>Price per kg.</strong> A rate per kilogram of finished boxes. The box price then depends on how much the box weighs, which depends on its size and the paper used. Per-kg pricing is common for plain brown boxes in bulk.</li>
+</ul>
+<p>A per-kg rate on its own tells you very little. A low rate on heavy, over-specified board can cost more per box than a higher rate on a lighter, correctly specified box. Always convert quotes to a price per box before you compare them.</p>
+
+<h2>What decides the price of a corrugated box</h2>
+<p>Every quote is built from the same ingredients. Knowing them helps you see where the money goes and where you can save.</p>
+<ul>
+<li><strong>Paper grade, GSM and BF.</strong> Paper is the biggest cost. Kraft paper is sold by weight, so heavier paper (higher GSM, grams per square metre) costs more per box. Higher bursting factor (BF) paper is stronger and usually more expensive per kg.</li>
+<li><strong>Number of plies.</strong> A 3 ply box has two liners and one fluted layer, a 5 ply box three liners and two flutes, and a 7 ply box four liners and three flutes. Each extra layer adds paper weight and machine time. Our <a href="guides/3-ply-vs-5-ply-vs-7-ply-corrugated-boxes.html">3 ply vs 5 ply vs 7 ply guide</a> explains which strength you actually need.</li>
+<li><strong>Box size and style.</strong> A bigger box needs a bigger sheet of board. A regular slotted carton (RSC) uses board efficiently, while die-cut styles such as mailer boxes or boxes with locking tabs use more board and need a cutting die.</li>
+<li><strong>Flute type.</strong> Flutes are the wavy middle layers. Taller flutes (A and C) use more paper than shorter ones (B and E) for the same box, but give more cushioning and stacking strength.</li>
+<li><strong>Printing.</strong> Plain boxes cost least. Each printing colour adds ink, setup time and printing plates. Full-colour offset printing on a laminated top sheet costs considerably more than one or two flexo colours.</li>
+<li><strong>Quantity and setup.</strong> Plates, dies and machine changeovers are one-time costs spread across the order. The same box is cheaper per piece at 10,000 units than at 500.</li>
+<li><strong>Extras.</strong> Partitions, inserts, handles, water-resistant coating, lamination and special gluing all add cost.</li>
+<li><strong>Delivery and GST.</strong> Some quotes include delivery to your location and some are ex-factory. GST is charged on top of the box price. Check whether each quote is inclusive or exclusive of freight and GST.</li>
+</ul>
+
+<h2>How to estimate the board weight of your box</h2>
+<p>Because paper is the largest cost, the weight of board in a box is the best way to understand its price. You can estimate it in three steps.</p>
+<ol>
+<li><strong>Work out the board sheet size.</strong> For a regular slotted carton with internal dimensions length (L) x width (W) x height (H) in millimetres, the sheet is roughly <strong>2 x (L + W) + 35 mm</strong> long (the extra 35 mm is the glue flap) and <strong>H + W</strong> wide (the top and bottom flaps).</li>
+<li><strong>Add up the paper weight per square metre.</strong> Add the GSM of each liner. For each fluted layer, multiply its GSM by about 1.4, because the wavy paper is longer than the flat sheet it sits in.</li>
+<li><strong>Multiply.</strong> Sheet area in square metres x total board GSM = grams per box.</li>
+</ol>
+<p>Here is a worked example for a 300 x 200 x 200 mm box, using 150 GSM liners and 120 GSM fluting. The sheet is 1,035 x 400 mm, or 0.414 square metres.</p>
+<table>
+<thead><tr><th>Construction</th><th>Board weight per m²</th><th>Approx. weight per box</th><th>Board weight vs 3 ply</th></tr></thead>
+<tbody>
+<tr><th><b>3 ply</b><span>2 liners + 1 flute</span></th><td>2 x 150 + 120 x 1.4 = 468 g</td><td>about 194 g</td><td>baseline</td></tr>
+<tr><th><b>5 ply</b><span>3 liners + 2 flutes</span></th><td>3 x 150 + 2 x 168 = 786 g</td><td>about 325 g</td><td>about 1.7 x</td></tr>
+<tr><th><b>7 ply</b><span>4 liners + 3 flutes</span></th><td>4 x 150 + 3 x 168 = 1,104 g</td><td>about 457 g</td><td>about 2.4 x</td></tr>
+</tbody>
+</table>
+<p>If a supplier quotes per kg, the board cost of each box is roughly its weight in kg multiplied by that rate. Printing, setup, extras, delivery and GST then come on top. Treat these figures as estimates: actual weight varies with flute type, paper and trim.</p>
+
+<h2>Estimate your box and build your quote request</h2>
+<p>Enter your box details below. The estimator works out the sheet size and board weight, and turns your answers into a brief you can send us in one click.</p>
+<div class="brief-tool" data-brief-tool>
+<div class="bt-grid">
+<div><label for="bt-l">Length (mm)</label><input id="bt-l" type="number" inputmode="numeric" min="20" max="3000" value="300" data-bt="l"></div>
+<div><label for="bt-w">Width (mm)</label><input id="bt-w" type="number" inputmode="numeric" min="20" max="3000" value="200" data-bt="w"></div>
+<div><label for="bt-h">Height (mm)</label><input id="bt-h" type="number" inputmode="numeric" min="20" max="3000" value="200" data-bt="h"></div>
+<div><label for="bt-ply">Ply</label><select id="bt-ply" data-bt="ply"><option value="3" selected>3 ply</option><option value="5">5 ply</option><option value="7">7 ply</option></select></div>
+<div><label for="bt-gsm">Liner paper (GSM)</label><select id="bt-gsm" data-bt="gsm"><option value="120">120 GSM</option><option value="150" selected>150 GSM</option><option value="180">180 GSM</option><option value="200">200 GSM</option></select></div>
+<div><label for="bt-qty">Quantity (boxes)</label><input id="bt-qty" type="number" inputmode="numeric" min="1" value="5000" data-bt="qty"></div>
+<div><label for="bt-print">Printing</label><select id="bt-print" data-bt="print"><option value="Plain, no printing" selected>Plain, no printing</option><option value="1–2 colour print">1–2 colour print</option><option value="Full-colour print">Full-colour print</option></select></div>
+<div><label for="bt-rate">Supplier rate (₹ per kg, optional)</label><input id="bt-rate" type="number" inputmode="decimal" min="0" step="0.5" placeholder="e.g. your current rate" data-bt="rate"></div>
+</div>
+<div class="bt-out" aria-live="polite">
+<div><span>Sheet size</span><b data-bt-out="sheet">1,035 x 400 mm</b></div>
+<div><span>Board weight per box</span><b data-bt-out="weight">about 194 g</b></div>
+<div><span>Total board for your quantity</span><b data-bt-out="total">about 969 kg</b></div>
+<div><span>Board cost per box at your rate</span><b data-bt-out="cost">enter a rate</b></div>
+</div>
+<p class="bt-note">Estimate only, for a regular slotted carton using 120 GSM fluting. Printing, setup, extras, delivery and GST are not included.</p>
+<button type="button" class="btn btn-green" data-bt-apply>Add these details to my quote request</button>
+</div>
+
+<h2>Why corrugated box prices change</h2>
+<p>Box prices in India move mainly with the price of kraft paper. Most Indian kraft paper is made from recycled fibre, so its price follows the market for waste paper and old corrugated containers, as well as energy and transport costs. When paper prices rise, box makers usually revise rates, so a quote is normally valid for a limited period. For regular orders, ask how often prices are reviewed and how changes are communicated.</p>
+
+<h2>How to get quotes you can compare</h2>
+<p>Send every supplier the same brief so the quotes are like for like:</p>
+<ul>
+<li>Internal dimensions in millimetres (L x W x H) and the box style</li>
+<li>What goes inside, its weight, and how the boxes are stacked and transported</li>
+<li>Ply, flute and paper specification, or ask the supplier to recommend one</li>
+<li>Printing: number of colours, coverage and artwork</li>
+<li>Order quantity and how often you will reorder</li>
+<li>Delivery location, and whether prices should include freight and GST</li>
+</ul>
+<p>When quotes arrive, check the paper GSM and BF stated for each layer. A cheaper quote with lighter paper is not the same box.</p>
+
+<h2>Ways to reduce your box cost without losing strength</h2>
+<ul>
+<li><strong>Right-size the box.</strong> Removing empty space reduces board, void fill and freight.</li>
+<li><strong>Do not over-specify.</strong> A well-designed 3 ply box with the right paper is often enough where people default to 5 ply. Test samples with your real product.</li>
+<li><strong>Reduce printing.</strong> One or two flexo colours can look sharp on kraft board and cost far less than full colour.</li>
+<li><strong>Standardise sizes.</strong> Fewer box sizes mean larger runs and better prices per piece.</li>
+<li><strong>Order in larger, planned batches.</strong> Setup costs are spread across more boxes.</li>
+</ul>
+
+<h2>Get a price for your box</h2>
+<p>OXY PACK GLOBAL manufactures corrugated boxes in Gondal, Rajkot (Gujarat) and supplies businesses across India. We are ISO 9001 certified, use FSC®-certified paper and make a sample before bulk production. Use the estimator above or the form on this page. We reply within one business day with a recommended specification and a price per box.</p>
+""",
+        faqs=[
+            ("How are corrugated boxes priced in India?",
+             "Most manufacturers quote either a price per piece or a rate per kg. Per-piece prices are easiest to compare. With a per-kg rate, the box price depends on the box's weight, which depends on its size and the paper used, so convert every quote to a price per box."),
+            ("Why do two suppliers quote such different prices for the same box?",
+             "Quotes often differ in paper GSM and BF, ply, flute, printing, wastage allowance, and whether delivery and GST are included. Compare the stated specification for each layer, not just the final number."),
+            ("Does a 5 ply box cost much more than a 3 ply box?",
+             "A 5 ply box uses roughly 1.7 times the board weight of an equivalent 3 ply box, plus extra machine time, so it costs noticeably more. Choose 5 ply when the weight, stacking or transport conditions need it."),
+            ("What is the minimum order quantity for corrugated boxes?",
+             "The MOQ depends on size, board grade and printing. Plain boxes usually have lower minimums than printed ones. Share your quantity in the quote form and we confirm the MOQ with your price."),
+            ("Is GST included in corrugated box prices?",
+             "GST is charged on top of the box price. Some suppliers quote inclusive of GST and some exclusive, so check each quote before comparing."),
+            ("How can I reduce the cost of my corrugated boxes?",
+             "Right-size the box, avoid over-specifying ply or paper, reduce the number of print colours, standardise box sizes and order in larger planned batches."),
+        ],
+        related=["corrugated-export-cartons","heavy-duty-boxes","printed-mailer-boxes"],
+    ),
 ]

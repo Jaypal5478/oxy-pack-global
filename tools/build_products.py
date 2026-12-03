@@ -1084,6 +1084,7 @@ except ImportError:
     GUIDES = []
 GUIDE_IMG = {"import-paper-packaging-from-india": "assets/img/export-container-port.jpg",
              "3-ply-vs-5-ply-vs-7-ply-corrugated-boxes": "assets/img/corrugated-box-open.jpg",
+             "corrugated-box-price-india": "assets/img/corrugated-shipping-carton.jpg",
 }
 GUIDE_DATE = "2026-11-19"
 PROD = {p["slug"]: p for p in PRODUCTS}
@@ -1144,7 +1145,7 @@ def build_guide(g):
 </div>
 </section>'''
     article = {"@context": "https://schema.org", "@type": "Article", "headline": g["h1"], "description": g["description"],
-               "image": SITE + "/" + img, "datePublished": GUIDE_DATE, "dateModified": GUIDE_DATE,
+               "image": SITE + "/" + img, "datePublished": g.get("date", GUIDE_DATE), "dateModified": g.get("date", GUIDE_DATE),
                "author": {"@type": "Organization", "name": "OXY PACK GLOBAL", "url": SITE + "/"},
                "publisher": {"@type": "Organization", "name": "OXY PACK GLOBAL",
                              "logo": {"@type": "ImageObject", "url": SITE + "/assets/img/oxy-pack-global-logo.png"}},
