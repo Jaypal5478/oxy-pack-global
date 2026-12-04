@@ -550,3 +550,7 @@ a.soft-card:hover{border-color:var(--green-500);color:inherit}
 .brief-tool .btn{align-self:flex-start}
 @media (max-width:1000px){.bt-grid,.bt-out{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:480px){.bt-grid,.bt-out{grid-template-columns:minmax(0,1fr)}.brief-tool{padding:18px}.brief-tool .btn{align-self:stretch;justify-content:center}}
+.bt-preview{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;line-height:1.6;background:#fff;border:1px dashed var(--line-2);border-radius:var(--radius);padding:12px 14px;color:var(--muted-2)}
+.brief-tool > div > label{font-size:13px;margin-bottom:6px}
+.brief-tool > div > input{padding:11px 12px}
+[data-brief-builder] .bt-grid{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}

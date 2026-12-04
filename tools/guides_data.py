@@ -351,4 +351,104 @@ GUIDES = [
         ],
         related=["corrugated-export-cartons","heavy-duty-boxes","printed-mailer-boxes"],
     ),
+    dict(
+        slug="source-custom-boxes-from-india-usa",
+        title="Source Custom Boxes from India for Your US Business",
+        description="Step-by-step guide for US companies sourcing custom boxes from India: specs in inches and ECT, samples, testing, shipping to US ports and customs.",
+        h1="How to Source Custom Boxes from India for Your US Business",
+        intro="More US brands, distributors and fulfilment businesses now buy printed mailers, shipping cartons and gift boxes from India. This guide covers what is worth sourcing, how to write a spec an Indian factory can quote accurately, and how boxes get from the factory to your US warehouse.",
+        read_time=8,
+        date="2026-12-04",
+        body="""
+<h2>Why US companies source boxes from India</h2>
+<p>India has a large paper and corrugated industry, competitive conversion costs and many factories that already export. For US buyers this means three practical advantages.</p>
+<ul>
+<li><strong>Labour-intensive packaging costs less to make.</strong> Printed mailer boxes, rigid gift boxes, folding cartons with special finishes and hand-assembled packs can cost noticeably less to produce in India than domestically.</li>
+<li><strong>Paper-based alternatives to plastic.</strong> Indian manufacturers make paper mailers, honeycomb wrap, paper void fill and food packaging that help brands move away from plastic.</li>
+<li><strong>One supplier for several items.</strong> Boxes, cartons, bags and protective packaging can be combined in one shipment, which keeps freight per unit down.</li>
+</ul>
+
+<h2>Which boxes are worth sourcing from India</h2>
+<p>Overseas sourcing works best when the packaging has real conversion value and you can plan ahead.</p>
+<table>
+<thead><tr><th>Usually worth sourcing</th><th>Usually better bought locally</th></tr></thead>
+<tbody>
+<tr><td>Printed e-commerce mailer boxes in steady volumes</td><td>Plain shipping cartons in small quantities, where freight outweighs the saving</td></tr>
+<tr><td>Rigid gift boxes, jewellery and luxury packaging</td><td>Urgent top-up orders you need within days</td></tr>
+<tr><td>Printed folding cartons and retail packaging</td><td>Custom sizes you only need a few hundred of</td></tr>
+<tr><td>Kraft paper bags and paper protective packaging</td><td>Items whose design changes every few weeks</td></tr>
+</tbody>
+</table>
+<p>Many buyers start with one or two high-value items, then add more once the first shipment has gone smoothly.</p>
+
+<h2>Write a spec an Indian factory can quote</h2>
+<p>US and Indian packaging use different conventions. Clearing these up in your first message saves days of back and forth.</p>
+<ul>
+<li><strong>Dimensions.</strong> US boxes are usually described in inches as length x width x depth. Indian factories work in millimetres. Send whichever you use, say which, and state whether the sizes are inside or outside dimensions. Inside dimensions are safer because they describe the space your product needs.</li>
+<li><strong>Board strength.</strong> US buyers often specify ECT (edge crush test, such as 32 ECT or 44 ECT) or Mullen burst strength. Indian factories usually specify board by paper GSM, bursting factor (BF) and ply. Give your US rating and ask the factory to propose a board that meets it, then confirm it on samples. Our <a href="guides/3-ply-vs-5-ply-vs-7-ply-corrugated-boxes.html">3 ply vs 5 ply vs 7 ply guide</a> explains how these tests relate.</li>
+<li><strong>Printing.</strong> Number of colours, inside or outside print, Pantone references and finishes such as matte or gloss varnish. Send vector artwork (AI, PDF or EPS) when it is ready.</li>
+<li><strong>What goes inside.</strong> Product weight, how many units per box, and whether boxes travel by parcel carrier, pallet or both.</li>
+<li><strong>Volumes.</strong> First order quantity and expected annual usage. Price per box usually falls as quantity rises.</li>
+</ul>
+
+<h2>Samples and testing before you commit</h2>
+<p>Ask for a structural sample to check size and strength, and a printed pre-production sample to check colour. Agree upfront who pays for samples and courier.</p>
+<p>Test samples the way the boxes will be used: pack real product, ship a few through your usual carrier and stack them as your warehouse does. Many US retailers and marketplaces ask suppliers for transit or drop testing, often to ISTA procedures. If you have a test requirement, put it in your brief so it can be planned for. Keep one approved sample as the reference for bulk production.</p>
+
+<h2>Shipping custom boxes to the USA</h2>
+<ul>
+<li><strong>Incoterms.</strong> With <strong>FOB</strong> (Free On Board) the factory delivers to the Indian port and your forwarder handles ocean freight. With <strong>CIF</strong> the seller also pays freight and insurance to your US port. With <strong>DDP</strong> the seller delivers to your door with duties paid. Our <a href="guides/import-paper-packaging-from-india.html">import guide</a> compares them in detail.</li>
+<li><strong>Full container or shared container.</strong> A full container (FCL) gives the lowest freight per box. For a first order, a shared container (LCL) lets you start smaller.</li>
+<li><strong>US ports.</strong> Boxes from India usually arrive through East Coast and Gulf ports such as New York/New Jersey, Savannah or Houston, or through Los Angeles/Long Beach on the West Coast, then move inland by truck or rail.</li>
+<li><strong>Customs.</strong> Most importers use a licensed US customs broker. For ocean freight an Importer Security Filing (ISF) must be submitted before the goods are loaded abroad, and formal entries need a customs bond. Your broker also confirms the classification and the duty currently payable on your packaging, which can change, so check it before you order.</li>
+<li><strong>Transit time.</strong> Plan for several weeks of ocean transit plus customs clearance and inland delivery. Your forwarder can give you the current schedule for your route.</li>
+</ul>
+
+<h2>Build your sourcing brief</h2>
+<p>Answer a few questions below and we will turn them into a brief for our export team. Nothing is sent until you submit the quote form.</p>
+<div class="brief-tool" data-brief-builder data-brief-title="US sourcing brief" data-brief-country="USA">
+<div class="bt-grid">
+<div><label for="bb-product">Box type</label><select id="bb-product" data-brief-label="Box type"><option>Printed mailer boxes</option><option>Shipping cartons (RSC)</option><option>Folding cartons</option><option>Rigid gift boxes</option><option>Kraft paper bags</option><option>Not sure yet</option></select></div>
+<div><label for="bb-size">Inside size (L x W x D)</label><input id="bb-size" type="text" placeholder="e.g. 12 x 9 x 4" data-brief-label="Inside size"></div>
+<div><label for="bb-unit">Units</label><select id="bb-unit" data-brief-label="Units"><option>inches</option><option>mm</option></select></div>
+<div><label for="bb-strength">Strength</label><select id="bb-strength" data-brief-label="Strength"><option>Please recommend</option><option>32 ECT</option><option>44 ECT</option><option>Mullen 200#</option><option>Other (see notes)</option></select></div>
+<div><label for="bb-qty">First order quantity</label><input id="bb-qty" type="text" placeholder="e.g. 10,000 boxes" data-brief-label="First order quantity"></div>
+<div><label for="bb-print">Printing</label><select id="bb-print" data-brief-label="Printing"><option>1–2 colours, outside</option><option>Full colour, outside</option><option>Outside and inside print</option><option>Plain, no printing</option></select></div>
+<div><label for="bb-port">Delivery to</label><select id="bb-port" data-brief-label="Delivery to"><option>New York / New Jersey</option><option>Savannah</option><option>Houston</option><option>Los Angeles / Long Beach</option><option>Inland (door delivery)</option><option>Not sure yet</option></select></div>
+<div><label for="bb-terms">Shipping terms</label><select id="bb-terms" data-brief-label="Shipping terms"><option>Not sure, please advise</option><option>FOB India</option><option>CIF US port</option><option>DDP delivered</option></select></div>
+</div>
+<div><label for="bb-notes">Notes (testing, artwork, deadline)</label><input id="bb-notes" type="text" placeholder="e.g. ISTA test needed, need boxes by April" data-brief-label="Notes"></div>
+<pre class="bt-preview" data-brief-preview aria-live="polite"></pre>
+<button type="button" class="btn btn-green" data-brief-apply>Add this brief to my quote request</button>
+</div>
+
+<h2>A realistic first-order sequence</h2>
+<ol>
+<li>Send your brief and artwork. We reply within one business day with a recommended specification and price.</li>
+<li>Approve structural and printed samples, shipped to you by international courier.</li>
+<li>Confirm the order, delivery terms and dispatch date.</li>
+<li>Production, with batch quality checks and a pre-shipment inspection report before loading.</li>
+<li>Ocean freight to your US port, customs clearance by your broker, and inland delivery.</li>
+</ol>
+<p>Order well before you run out of stock, especially before peak retail seasons, when factories and shipping lines are busiest.</p>
+
+<h2>Start with a trial order</h2>
+<p>OXY PACK GLOBAL manufactures custom paper packaging in Gujarat, India and exports to buyers in 20+ countries. We are ISO 9001 certified, work with FSC®-certified paper, make samples before bulk production and can combine different packaging items in one shipment. See our <a href="markets/usa-canada-paper-packaging.html">packaging for the USA and Canada</a> page, use the brief builder above, or send your requirement through the form below.</p>
+""",
+        faqs=[
+            ("Is it worth importing custom boxes from India to the USA?",
+             "It usually is for printed, labour-intensive or premium packaging ordered in steady volumes, such as mailer boxes, rigid gift boxes and printed cartons. For small quantities of plain cartons or urgent orders, buying locally is often better because freight and lead time outweigh the saving."),
+            ("Can you make boxes to ECT or Mullen specifications?",
+             "Yes. Tell us your target, such as 32 ECT or 44 ECT, and we propose a board construction to meet it and confirm it on samples before bulk production."),
+            ("Do I need a customs broker to import packaging into the USA?",
+             "Most importers use a licensed US customs broker. The broker handles the entry, the Importer Security Filing for ocean freight and the customs bond, and confirms the duty currently payable on your packaging."),
+            ("Can I order less than a full container?",
+             "Yes. A shared container (LCL) lets you start with a trial order, and different packaging items can be combined in one shipment."),
+            ("How do I get samples in the USA?",
+             "We send structural and printed samples by international courier before bulk production. Sample and courier costs are agreed upfront."),
+            ("Which shipping terms should I choose?",
+             "Choose FOB if you already work with a freight forwarder, or CIF if you want the price to include ocean freight to your US port. Ask us whether DDP delivered pricing is available for your destination."),
+        ],
+        related=["printed-mailer-boxes","corrugated-export-cartons","rigid-gift-boxes"],
+    ),
 ]

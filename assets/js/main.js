@@ -131,6 +131,43 @@
     }
   });
 
+  // Generic quote brief builder ([data-brief-builder]): fields marked data-brief-label
+  // become "Label: value" lines, previewed live and copied into the quote form on request.
+  document.querySelectorAll('[data-brief-builder]').forEach(function (tool) {
+    var fields = tool.querySelectorAll('[data-brief-label]');
+    var preview = tool.querySelector('[data-brief-preview]');
+    var title = tool.getAttribute('data-brief-title') || 'Quote request';
+    function text() {
+      var lines = [title];
+      fields.forEach(function (f) {
+        var v = (f.value || '').trim();
+        if (v) lines.push(f.getAttribute('data-brief-label') + ': ' + v.slice(0, 200));
+      });
+      return lines.join('\n') + '\n';
+    }
+    function show() { if (preview) preview.textContent = text(); }
+    tool.addEventListener('input', show);
+    tool.addEventListener('change', show);
+    show();
+    var apply = tool.querySelector('[data-brief-apply]');
+    var msgEl = document.getElementById('message');
+    if (apply && msgEl) {
+      apply.addEventListener('click', function () {
+        msgEl.value = text();
+        var country = tool.getAttribute('data-brief-country');
+        var cEl = document.getElementById('country');
+        if (country && cEl && !cEl.value) cEl.value = country;
+        var qty = tool.querySelector('[data-brief-label*="quantity" i]');
+        var qEl = document.getElementById('quantity');
+        if (qty && qty.value && qEl && !qEl.value) qEl.value = qty.value;
+        track('select_content', { content_type: 'brief_builder', item_id: location.pathname });
+        var q = document.getElementById('quote');
+        if (q) q.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        setTimeout(function () { var n = document.getElementById('name'); if (n) n.focus({ preventScroll: true }); }, 600);
+      });
+    }
+  });
+
   // Quote form (FormSubmit AJAX endpoint)
   var form = document.getElementById('quote-form');
   // Prefill from a product card link (?product=...&cat=...)

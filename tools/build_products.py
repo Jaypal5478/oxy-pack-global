@@ -1085,6 +1085,7 @@ except ImportError:
 GUIDE_IMG = {"import-paper-packaging-from-india": "assets/img/export-container-port.jpg",
              "3-ply-vs-5-ply-vs-7-ply-corrugated-boxes": "assets/img/corrugated-box-open.jpg",
              "corrugated-box-price-india": "assets/img/corrugated-shipping-carton.jpg",
+             "source-custom-boxes-from-india-usa": "assets/img/shipping-port-aerial.jpg",
 }
 GUIDE_DATE = "2026-11-19"
 PROD = {p["slug"]: p for p in PRODUCTS}
