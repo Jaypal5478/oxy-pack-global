@@ -451,4 +451,103 @@ GUIDES = [
         ],
         related=["printed-mailer-boxes","corrugated-export-cartons","rigid-gift-boxes"],
     ),
+    dict(
+        slug="ramadan-eid-gift-boxes-2027",
+        title="Ramadan & Eid Gift Boxes 2027: When to Order",
+        description="Ramadan 2027 is expected around 8 February. Plan your Ramadan and Eid gift boxes: popular formats, design tips, GCC shipping and an order timeline planner.",
+        h1="Ramadan & Eid Gift Boxes: Your Order Timeline for 2027",
+        intro="Ramadan and Eid are the biggest gifting seasons for date, sweet, chocolate and perfume brands across the UAE and GCC. Custom boxes take time to design, sample, produce and ship, so the brands that order early get their packaging on shelf when demand starts.",
+        read_time=7,
+        date="2026-12-06",
+        body="""
+<h2>When Ramadan and Eid fall in 2027</h2>
+<p>Ramadan 2027 is expected to begin around <strong>8 February 2027</strong>, with Eid al-Fitr expected around <strong>9–10 March 2027</strong>. The exact dates depend on the sighting of the moon, so they can move by a day. Gifting starts before Ramadan itself: retailers and corporate buyers usually want stock on shelves and in warehouses several weeks earlier.</p>
+<p>That makes December and early January the key months to brief, sample and approve your boxes.</p>
+
+<h2>Popular Ramadan and Eid packaging</h2>
+<ul>
+<li><strong>Date boxes</strong> with inserts that hold dates neatly, from single-layer trays to premium multi-tier boxes.</li>
+<li><strong>Sweet and chocolate boxes</strong>, including assortments with partitions.</li>
+<li><strong>Perfume, oud and bakhoor gift boxes</strong>, often rigid boxes with magnetic or lift-off lids.</li>
+<li><strong>Gift hampers</strong> that combine several products in one presentation box.</li>
+<li><strong>Paper tubes</strong> for tea, coffee, spices and small gifts.</li>
+<li><strong>Printed paper gift bags</strong> to carry boxes and hampers.</li>
+</ul>
+<p>See examples of gift hampers and sweet boxes we have made in our <a href="markets/uae-gcc-paper-packaging.html">UAE &amp; GCC packaging</a> page.</p>
+
+<h2>Plan backwards from your in-store date</h2>
+<p>Custom gift packaging goes through four stages, and each one takes time:</p>
+<ol>
+<li><strong>Brief and design.</strong> Box style, size, inserts, artwork and finishes are agreed.</li>
+<li><strong>Samples.</strong> A structural sample confirms size and fit; a printed sample confirms colours and finishes.</li>
+<li><strong>Production.</strong> Printing, lamination, foiling, embossing, assembly and quality checks. Rigid boxes with special finishes take longer than printed folding cartons.</li>
+<li><strong>Shipping and customs.</strong> Sea freight from India's west coast to Jebel Ali and other Gulf ports is a short crossing, but you still need time for port handling, customs and delivery.</li>
+</ol>
+<p>Factories and shipping lines get busy before every major gifting season, so leave a buffer. The planner below uses conservative planning times to suggest your deadlines.</p>
+
+<h2>Plan your Ramadan order</h2>
+<p>Choose the date you need boxes in your warehouse. The planner works back to suggested deadlines and adds them to your quote request.</p>
+<div class="brief-tool" data-brief-builder data-brief-title="Ramadan / Eid gift box enquiry" data-brief-country="UAE">
+<p style="margin:0;font-size:15px">Expected start of Ramadan 2027 (8 February) is in <span class="countdown" data-countdown-to="2027-02-08">about two months</span>.</p>
+<div class="bt-grid">
+<div><label for="rm-date">Boxes needed in your warehouse by</label><input id="rm-date" type="date" value="2027-01-25" data-plan-target data-brief-label="Boxes needed by"></div>
+<div><label for="rm-type">Box type</label><select id="rm-type" data-brief-label="Box type"><option>Date box with insert</option><option>Sweet / chocolate box</option><option>Perfume or oud rigid box</option><option>Gift hamper box</option><option>Paper tube</option><option>Printed gift bag</option></select></div>
+<div><label for="rm-qty">Quantity</label><input id="rm-qty" type="text" placeholder="e.g. 5,000 boxes" data-brief-label="Quantity"></div>
+<div><label for="rm-finish">Finish</label><select id="rm-finish" data-brief-label="Finish"><option>Gold or silver foil</option><option>Embossing</option><option>Matte lamination</option><option>Spot UV</option><option>Not sure yet</option></select></div>
+<div><label for="rm-lang">Print language</label><select id="rm-lang" data-brief-label="Print language"><option>Arabic and English</option><option>Arabic only</option><option>English only</option></select></div>
+<div><label for="rm-port">Deliver to</label><select id="rm-port" data-brief-label="Deliver to"><option>Dubai / Jebel Ali, UAE</option><option>Abu Dhabi, UAE</option><option>Saudi Arabia</option><option>Oman</option><option>Qatar</option><option>Kuwait</option><option>Bahrain</option></select></div>
+</div>
+<ul class="plan-steps">
+<li data-plan-weeks="7"><span>Send your brief and artwork</span><b data-plan-date>7 Dec 2026</b></li>
+<li data-plan-weeks="6"><span>Approve samples</span><b data-plan-date>14 Dec 2026</b></li>
+<li data-plan-weeks="2"><span>Production complete, ready to ship</span><b data-plan-date>11 Jan 2027</b></li>
+<li data-plan-weeks="0"><span>Boxes in your warehouse</span><b data-plan-date>25 Jan 2027</b></li>
+</ul>
+<p class="plan-warn" data-plan-warning hidden>Some deadlines have already passed. Contact us today and we will tell you what is still possible.</p>
+<p class="bt-note" style="margin:0;font-size:13px;color:var(--muted)">Planning times for printed gift boxes: 1 week for samples, 4 weeks for production and 2 weeks for shipping, customs and delivery. Rigid boxes with special finishes can take longer; we confirm exact dates with your quote.</p>
+<pre class="bt-preview" data-brief-preview aria-live="polite"></pre>
+<button type="button" class="btn btn-green" data-brief-apply>Add this plan to my quote request</button>
+</div>
+
+<h2>Designing gift boxes for the Gulf market</h2>
+<ul>
+<li><strong>Bilingual artwork.</strong> Many brands print Arabic and English. Have Arabic text set by a native speaker and check it on the printed sample, not only on screen.</li>
+<li><strong>Premium finishes.</strong> Foil, embossing, spot UV and soft-touch lamination are common on Ramadan packaging. Each adds production time, so decide early.</li>
+<li><strong>Food contact.</strong> For dates, sweets and chocolates, tell us whether products touch the packaging directly, so the right inner tray or liner is used.</li>
+<li><strong>Heat and humidity.</strong> Boxes may sit in hot warehouses and humid ports. Board and lamination should be chosen for the conditions.</li>
+</ul>
+
+<h2>Shipping to the UAE and GCC</h2>
+<p>India's west-coast ports have regular sailings to Jebel Ali and other Gulf ports. For buyers in the UAE, the India–UAE Comprehensive Economic Partnership Agreement, in force since May 2022, can lower import duty on qualifying goods. Check the duty for your exact product with your customs broker.</p>
+<p>Boxes are packed flat where possible to save freight. Rigid boxes ship assembled, so they take more space, which is another reason to plan quantities and shipping early.</p>
+
+<h2>Early-order checklist</h2>
+<ul>
+<li>Box type, size and quantity for each product</li>
+<li>Insert or partition layout</li>
+<li>Artwork in Arabic and English, in vector format</li>
+<li>Finishes: foil colour, embossing, lamination</li>
+<li>Delivery city and the date you need stock</li>
+<li>Whether you want one shipment or staggered deliveries</li>
+</ul>
+
+<h2>Start your Ramadan order</h2>
+<p>OXY PACK GLOBAL makes rigid gift boxes, printed cartons, paper tubes and gift bags in Gujarat, India, and ships to buyers across the UAE, Saudi Arabia, Oman, Qatar, Kuwait and Bahrain. We are ISO 9001 certified, work with FSC®-certified paper and make samples before bulk production. Use the planner above or the form below. We reply within one business day.</p>
+""",
+        faqs=[
+            ("When is Ramadan 2027?",
+             "Ramadan 2027 is expected to begin around 8 February 2027, and Eid al-Fitr around 9–10 March 2027. Exact dates depend on the sighting of the moon."),
+            ("When should I order Ramadan gift boxes?",
+             "For printed gift boxes, plan to brief your supplier about seven weeks before you need them in your warehouse. That allows time for samples, production, shipping and customs. Rigid boxes with special finishes can take longer, so brief those earlier."),
+            ("Can you print Arabic and English on gift boxes?",
+             "Yes. We print from your artwork, including Arabic and bilingual designs, and you approve a printed sample before bulk production."),
+            ("Can you make date boxes with inserts?",
+             "Yes. We make date and sweet boxes with inserts or partitions to hold products in place. Tell us whether products touch the packaging directly so we choose the right inner material."),
+            ("Do you ship to Dubai, Riyadh and other GCC cities?",
+             "Yes. We ship by sea from India's west coast to the UAE, Saudi Arabia, Oman, Qatar, Kuwait and Bahrain."),
+            ("What is the minimum order quantity for gift boxes?",
+             "The MOQ depends on box style, size and finishes. Share your quantity in the quote form and we confirm the MOQ with your price."),
+        ],
+        related=["rigid-gift-boxes","paper-tubes","printed-folding-cartons"],
+    ),
 ]

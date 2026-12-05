@@ -554,3 +554,14 @@ a.soft-card:hover{border-color:var(--green-500);color:inherit}
 .brief-tool > div > label{font-size:13px;margin-bottom:6px}
 .brief-tool > div > input{padding:11px 12px}
 [data-brief-builder] .bt-grid{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+/* Courier weight + order planner outputs (brief builder) */
+.bt-out.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.plan-steps{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.plan-steps li{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px}
+.plan-steps li span{color:var(--muted-2);font-size:15px}
+.plan-steps li b{font-family:var(--font-head);color:var(--navy-800);font-variant-numeric:tabular-nums;white-space:nowrap}
+.plan-steps li.late{border-color:#E7B4A8;background:#FDF3F0}
+.plan-steps li.late b{color:#B23A1E}
+.plan-warn{margin:0;font-size:14px;color:#B23A1E;font-weight:600}
+.countdown{display:inline-block;font-family:var(--font-head);font-weight:800;color:var(--green-600,#2E8424)}
+@media (max-width:480px){.bt-out.two{grid-template-columns:minmax(0,1fr)}.plan-steps li{flex-direction:column;align-items:flex-start;gap:2px}}

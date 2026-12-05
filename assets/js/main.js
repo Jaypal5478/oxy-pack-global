@@ -137,15 +137,53 @@
     var fields = tool.querySelectorAll('[data-brief-label]');
     var preview = tool.querySelector('[data-brief-preview]');
     var title = tool.getAttribute('data-brief-title') || 'Quote request';
+    // Optional courier weight calculator: inputs with data-vol="l|w|h|kg|div", outputs [data-vol-out="vol|charge"]
+    var volF = function (k) { var el = tool.querySelector('[data-vol="' + k + '"]'); var v = el ? parseFloat(el.value) : NaN; return isFinite(v) && v > 0 ? v : 0; };
+    var vol = null;
+    function calcVol() {
+      if (!tool.querySelector('[data-vol]')) return;
+      var l = volF('l'), w = volF('w'), h = volF('h'), kg = volF('kg'), div = volF('div') || 5000;
+      vol = l && w && h ? { v: l * w * h / div, kg: kg } : null;
+      var vOut = tool.querySelector('[data-vol-out="vol"]'), cOut = tool.querySelector('[data-vol-out="charge"]');
+      if (vOut) vOut.textContent = vol ? vol.v.toFixed(2) + ' kg' : 'enter box size';
+      if (cOut) cOut.textContent = vol ? Math.max(vol.v, kg).toFixed(2) + ' kg' + (kg && vol.v > kg ? ' (by size)' : kg ? ' (by weight)' : '') : '–';
+    }
+    // Optional order planner: input[data-plan-target] date, [data-plan-weeks] steps with [data-plan-date] outputs
+    var plan = tool.querySelector('[data-plan-target]');
+    var fmtDate = function (d) { return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }); };
+    function calcPlan() {
+      if (!plan) return;
+      var t = plan.value ? new Date(plan.value + 'T00:00:00') : null;
+      var today = new Date(); today.setHours(0, 0, 0, 0);
+      tool.querySelectorAll('[data-plan-weeks]').forEach(function (step) {
+        var out = step.querySelector('[data-plan-date]');
+        if (!out) return;
+        if (!t || isNaN(t)) { out.textContent = 'pick a date'; step.classList.remove('late'); return; }
+        var d = new Date(t.getTime() - parseFloat(step.getAttribute('data-plan-weeks')) * 7 * 864e5);
+        out.textContent = fmtDate(d);
+        step.classList.toggle('late', d < today);
+      });
+      var warn = tool.querySelector('[data-plan-warning]');
+      if (warn) warn.hidden = !tool.querySelector('[data-plan-weeks].late');
+    }
+    tool.querySelectorAll('[data-countdown-to]').forEach(function (el) {
+      var days = Math.ceil((new Date(el.getAttribute('data-countdown-to') + 'T00:00:00') - new Date()) / 864e5);
+      el.textContent = days > 0 ? days + ' days' : 'now';
+    });
     function text() {
       var lines = [title];
       fields.forEach(function (f) {
         var v = (f.value || '').trim();
         if (v) lines.push(f.getAttribute('data-brief-label') + ': ' + v.slice(0, 200));
       });
+      if (vol) lines.push('Volumetric weight per box: ' + vol.v.toFixed(2) + ' kg' + (vol.kg ? ' (actual ' + vol.kg + ' kg)' : ''));
+      if (plan && plan.value) {
+        var first = tool.querySelector('[data-plan-weeks] [data-plan-date]');
+        if (first) lines.push('Suggested brief deadline: ' + first.textContent);
+      }
       return lines.join('\n') + '\n';
     }
-    function show() { if (preview) preview.textContent = text(); }
+    function show() { calcVol(); calcPlan(); if (preview) preview.textContent = text(); }
     tool.addEventListener('input', show);
     tool.addEventListener('change', show);
     show();

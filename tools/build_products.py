@@ -1087,6 +1087,7 @@ GUIDE_IMG = {"import-paper-packaging-from-india": "assets/img/export-container-p
              "3-ply-vs-5-ply-vs-7-ply-corrugated-boxes": "assets/img/corrugated-box-open.jpg",
              "corrugated-box-price-india": "assets/img/corrugated-shipping-carton.jpg",
              "source-custom-boxes-from-india-usa": "assets/img/shipping-port-aerial.jpg",
+             "ramadan-eid-gift-boxes-2027": "assets/img/kraft-gift-boxes.jpg",
 }
 GUIDE_DATE = "2026-11-19"
 PROD = {p["slug"]: p for p in PRODUCTS}
@@ -1210,7 +1211,7 @@ def home_guides_section():
 
 # ---------- updates to hand-written pages ----------
 def update_root_pages():
-    for name in ["index.html", "about.html", "industries.html", "contact.html", "404.html", "corrugated-box-manufacturer-rajkot.html", "packaging-box-manufacturer-india.html"]:
+    for name in ["index.html", "about.html", "industries.html", "contact.html", "404.html", "corrugated-box-manufacturer-rajkot.html", "packaging-box-manufacturer-india.html", "ecommerce-packaging-india.html"]:
         s = read(name)
         s = FOOTER_RE.sub(lambda m: FOOTER_PRODUCTS, s)
         write(name, s)
@@ -1292,7 +1293,7 @@ def write_sitemap():
     today = date.today().isoformat()
     urls = [("", "1.0"), ("products.html", "0.9")] + [(cat_url(c), "0.8") for c in CATEGORIES] + \
            [(prod_url(p), "0.7") for p in PRODUCTS] + [("export.html", "0.9")] + [(market_url(m), "0.8") for m in MARKETS] + [("guides.html", "0.7")] + \
-           [(guide_url(g), "0.7") for g in GUIDES] + [("corrugated-box-manufacturer-rajkot.html", "0.8"), ("packaging-box-manufacturer-india.html", "0.8"), ("about.html", "0.6"), ("industries.html", "0.6"), ("contact.html", "0.8")]
+           [(guide_url(g), "0.7") for g in GUIDES] + [("corrugated-box-manufacturer-rajkot.html", "0.8"), ("packaging-box-manufacturer-india.html", "0.8"), ("ecommerce-packaging-india.html", "0.8"), ("about.html", "0.6"), ("industries.html", "0.6"), ("contact.html", "0.8")]
     body = "\n".join(f"  <url><loc>{SITE}/{u}</loc><lastmod>{today}</lastmod><changefreq>monthly</changefreq><priority>{pr}</priority></url>"
                      for u, pr in urls)
     write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{body}\n</urlset>\n')
