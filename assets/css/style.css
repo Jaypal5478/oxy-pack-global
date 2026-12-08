@@ -565,3 +565,11 @@ a.soft-card:hover{border-color:var(--green-500);color:inherit}
 .plan-warn{margin:0;font-size:14px;color:#B23A1E;font-weight:600}
 .countdown{display:inline-block;font-family:var(--font-head);font-weight:800;color:var(--green-600,#2E8424)}
 @media (max-width:480px){.bt-out.two{grid-template-columns:minmax(0,1fr)}.plan-steps li{flex-direction:column;align-items:flex-start;gap:2px}}
+.bt-out.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:760px){.bt-out.three{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.bt-out.three{grid-template-columns:minmax(0,1fr)}}
+.bt-checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:8px}
+.bt-checks label{display:flex;gap:10px;align-items:flex-start;margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:10px 12px;font-weight:500;font-size:14px;color:var(--ink);cursor:pointer}
+.bt-checks input{width:18px;height:18px;padding:0;margin-top:2px;flex:none;accent-color:var(--green-600,#2E8424)}
+.bt-checks label:has(input:checked){border-color:var(--green-500,#3E9B32);background:#F2FAEF}
+.bt-group-label{margin:0;font-size:13px;font-weight:600;color:var(--navy-800)}

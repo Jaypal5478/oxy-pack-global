@@ -170,12 +170,51 @@
       var days = Math.ceil((new Date(el.getAttribute('data-countdown-to') + 'T00:00:00') - new Date()) / 864e5);
       el.textContent = days > 0 ? days + ' days' : 'now';
     });
+    // Optional box size / CBM calculator: inputs data-cbm="l|w|h|unit|qty|kg|export", outputs [data-cbm-out="box|total|ply|layer|pallet|pallets"]
+    var cbm = null;
+    function cbmF(k) { var el = tool.querySelector('[data-cbm="' + k + '"]'); return el ? el : null; }
+    function calcCbm() {
+      if (!tool.querySelector('[data-cbm]')) return;
+      var unit = cbmF('unit') ? cbmF('unit').value : 'mm';
+      var toMm = unit === 'in' ? 25.4 : unit === 'cm' ? 10 : 1;
+      var n = function (k) { var el = cbmF(k); var v = el ? parseFloat(el.value) : NaN; return isFinite(v) && v > 0 ? v : 0; };
+      var l = n('l') * toMm, w = n('w') * toMm, h = n('h') * toMm, qty = Math.round(n('qty')), kg = n('kg');
+      var exp = cbmF('export') ? cbmF('export').value === 'yes' : false;
+      var put = function (k, t) { var o = tool.querySelector('[data-cbm-out="' + k + '"]'); if (o) o.textContent = t; };
+      if (!(l && w && h)) { cbm = null; ['box', 'total', 'layer', 'pallet', 'pallets'].forEach(function (k) { put(k, 'enter all three sizes'); }); put('ply', kg ? '' : 'enter weight'); return; }
+      var box = l * w * h / 1e9;
+      var grade = kg > 20 ? 7 : kg > 5 ? 5 : 3;
+      if (exp && grade < 7) grade += 2;
+      var perLayer = Math.max(Math.floor(1200 / l) * Math.floor(1000 / w), Math.floor(1200 / w) * Math.floor(1000 / l));
+      var layers = Math.floor(1500 / h);
+      var perPallet = perLayer * layers;
+      cbm = { box: box, total: box * qty, ply: kg ? grade : 0, perPallet: perPallet, pallets: qty && perPallet ? Math.ceil(qty / perPallet) : 0, mm: [Math.round(l), Math.round(w), Math.round(h)] };
+      put('box', box.toFixed(4) + ' m³');
+      put('total', qty ? (box * qty).toFixed(2) + ' m³' : 'enter quantity');
+      put('ply', kg ? grade + ' ply' : 'enter weight');
+      put('layer', perLayer ? perLayer + ' boxes x ' + layers + ' layers' : 'too large for one pallet');
+      put('pallet', perPallet ? perPallet + ' boxes' : '–');
+      put('pallets', cbm.pallets ? cbm.pallets + (cbm.pallets === 1 ? ' pallet' : ' pallets') : '–');
+    }
     function text() {
       var lines = [title];
+      var ticked = {};
       fields.forEach(function (f) {
+        if (f.type === 'checkbox') {
+          if (!f.checked) return;
+          var g = f.getAttribute('data-brief-label');
+          (ticked[g] = ticked[g] || []).push(f.value);
+          return;
+        }
         var v = (f.value || '').trim();
         if (v) lines.push(f.getAttribute('data-brief-label') + ': ' + v.slice(0, 200));
       });
+      Object.keys(ticked).forEach(function (g) { lines.push(g + ': ' + ticked[g].join('; ')); });
+      if (cbm) {
+        lines.push('Box size: ' + cbm.mm.join(' x ') + ' mm');
+        lines.push('Volume: ' + cbm.box.toFixed(4) + ' m³ per box' + (cbm.total ? ', ' + cbm.total.toFixed(2) + ' m³ in total' : ''));
+        if (cbm.ply) lines.push('Suggested starting grade: ' + cbm.ply + ' ply');
+      }
       if (vol) lines.push('Volumetric weight per box: ' + vol.v.toFixed(2) + ' kg' + (vol.kg ? ' (actual ' + vol.kg + ' kg)' : ''));
       if (plan && plan.value) {
         var first = tool.querySelector('[data-plan-weeks] [data-plan-date]');
@@ -183,7 +222,7 @@
       }
       return lines.join('\n') + '\n';
     }
-    function show() { calcVol(); calcPlan(); if (preview) preview.textContent = text(); }
+    function show() { calcVol(); calcPlan(); calcCbm(); if (preview) preview.textContent = text(); }
     tool.addEventListener('input', show);
     tool.addEventListener('change', show);
     show();

@@ -550,4 +550,101 @@ GUIDES = [
         ],
         related=["rigid-gift-boxes","paper-tubes","printed-folding-cartons"],
     ),
+    dict(
+        slug="plastic-free-packaging-uk",
+        title="Plastic-Free Packaging for UK Businesses: Switch Guide",
+        description="How UK businesses can switch to plastic-free packaging: the Plastic Packaging Tax, single-use plastic bans and EPR explained, plus paper swaps for each item.",
+        h1="Plastic-Free Packaging for UK Businesses: A Practical Switch Guide",
+        intro="UK rules, costs and customer expectations are all pushing businesses away from plastic packaging. This guide explains the rules in plain English, shows a paper alternative for each common plastic item, and covers what to check before you switch.",
+        read_time=7,
+        date="2026-12-08",
+        body="""
+<h2>Why UK businesses are moving to paper packaging</h2>
+<p>Three forces are behind the switch. Taxes and producer fees make some plastic packaging more expensive. Bans have removed several single-use plastic items from sale. And many customers now expect brands to cut plastic, so packaging has become part of how a brand is judged.</p>
+<p>Paper and corrugated board can replace most plastic used for shipping, protection and retail, and paper packaging is widely recycled in the UK.</p>
+
+<h2>The UK rules in brief</h2>
+<ul>
+<li><strong>Plastic Packaging Tax.</strong> Since 1 April 2022, UK manufacturers and importers of plastic packaging pay a tax on plastic packaging components that contain less than 30% recycled plastic. It applies to components where plastic is the heaviest material by weight, and businesses below an annual threshold are exempt from paying. Check HMRC guidance for your items.</li>
+<li><strong>Single-use plastics ban in England.</strong> Since 1 October 2023, single-use plastic plates, trays, bowls and cutlery, balloon sticks, and some polystyrene food and drink containers and cups can no longer be supplied to the public. Scotland and Wales have similar bans.</li>
+<li><strong>Extended producer responsibility (EPR) for packaging.</strong> Under the UK's packaging EPR scheme, larger businesses that supply packaging pay fees based on the packaging they place on the market, with packaging that is harder to recycle expected to cost more over time.</li>
+</ul>
+<p>Rules and thresholds change, so confirm the details that apply to your business on GOV.UK.</p>
+
+<h2>Plastic-to-paper swaps</h2>
+<p>Most common plastic packaging items have a paper alternative.</p>
+<table>
+<thead><tr><th>Plastic item</th><th>Paper alternative</th><th>Good to know</th></tr></thead>
+<tbody>
+<tr><th><b>Bubble wrap</b></th><td>Honeycomb paper wrap</td><td>Expands into a cushioning mesh; use enough layers for fragile items</td></tr>
+<tr><th><b>Air pillows and loose fill</b></th><td>Paper void fill</td><td>Fills gaps and stops products moving in the box</td></tr>
+<tr><th><b>Poly mailer bags</b></th><td>Paper courier mailers or mailer boxes</td><td>Mailer boxes also protect and present the product</td></tr>
+<tr><th><b>Plastic carrier bags</b></th><td>Kraft paper carry bags</td><td>Twisted or flat handles, printed with your brand</td></tr>
+<tr><th><b>Plastic cups, bowls and clamshells</b></th><td>Paper cups, paper bowls, kraft takeaway boxes, moulded-fibre tableware</td><td>Ask for the right lining for hot, oily or wet food</td></tr>
+<tr><th><b>Plastic straws</b></th><td>Paper straws</td><td>Choose a grade that suits cold or thick drinks</td></tr>
+<tr><th><b>Plastic corner and edge protectors</b></th><td>Paper edge protectors</td><td>Strengthen pallet loads and protect box edges</td></tr>
+</tbody>
+</table>
+
+<h2>Choose your swaps</h2>
+<p>Tick the items you want to replace and we will put together samples and prices. Nothing is sent until you submit the quote form.</p>
+<div class="brief-tool" data-brief-builder data-brief-title="UK plastic-free packaging enquiry" data-brief-country="United Kingdom">
+<p class="bt-group-label">Plastic items to replace</p>
+<div class="bt-checks">
+<label for="uk-s1"><input id="uk-s1" type="checkbox" value="Bubble wrap → honeycomb paper wrap" data-brief-label="Swaps wanted" checked> Bubble wrap → honeycomb paper wrap</label>
+<label for="uk-s2"><input id="uk-s2" type="checkbox" value="Air pillows → paper void fill" data-brief-label="Swaps wanted"> Air pillows → paper void fill</label>
+<label for="uk-s3"><input id="uk-s3" type="checkbox" value="Poly mailers → paper mailers or mailer boxes" data-brief-label="Swaps wanted" checked> Poly mailers → paper mailers or mailer boxes</label>
+<label for="uk-s4"><input id="uk-s4" type="checkbox" value="Plastic carrier bags → kraft paper bags" data-brief-label="Swaps wanted"> Plastic carrier bags → kraft paper bags</label>
+<label for="uk-s5"><input id="uk-s5" type="checkbox" value="Plastic food containers → paper and moulded fibre" data-brief-label="Swaps wanted"> Plastic food containers → paper and moulded fibre</label>
+<label for="uk-s6"><input id="uk-s6" type="checkbox" value="Plastic straws → paper straws" data-brief-label="Swaps wanted"> Plastic straws → paper straws</label>
+<label for="uk-s7"><input id="uk-s7" type="checkbox" value="Plastic edge protectors → paper edge protectors" data-brief-label="Swaps wanted"> Plastic edge protectors → paper edge protectors</label>
+</div>
+<div class="bt-grid">
+<div><label for="uk-biz">Your business</label><select id="uk-biz" data-brief-label="Business type"><option>E-commerce / D2C brand</option><option>Retailer</option><option>Café or restaurant</option><option>Wholesaler or distributor</option><option>Manufacturer</option></select></div>
+<div><label for="uk-vol">Monthly volume</label><input id="uk-vol" type="text" placeholder="e.g. 5,000 orders" data-brief-label="Monthly volume"></div>
+<div><label for="uk-print">Branding</label><select id="uk-print" data-brief-label="Branding"><option>Plain is fine</option><option>Printed with our logo</option></select></div>
+<div><label for="uk-samples">Samples</label><select id="uk-samples" data-brief-label="Samples"><option>Yes, send samples</option><option>Price first</option></select></div>
+</div>
+<pre class="bt-preview" data-brief-preview aria-live="polite"></pre>
+<button type="button" class="btn btn-green" data-brief-apply>Add my swaps to the quote request</button>
+</div>
+
+<h2>What to check before you switch</h2>
+<ul>
+<li><strong>Performance.</strong> Test paper alternatives with your real products and delivery routes, especially for fragile, heavy, wet or greasy items.</li>
+<li><strong>Food contact.</strong> For food packaging, tell your supplier what the food is and how hot, oily or wet it gets, so the right paper and lining are used.</li>
+<li><strong>Recyclability.</strong> Plastic laminations and windows can make paper harder to recycle. Ask for recyclable options if that matters for your EPR fees or your customers.</li>
+<li><strong>Claims.</strong> Keep environmental claims accurate and specific, for example "made from FSC®-certified paper" rather than vague claims.</li>
+<li><strong>Storage.</strong> Paper packaging should be stored dry and off the floor.</li>
+</ul>
+
+<h2>Sourcing paper packaging from India for the UK</h2>
+<p>Many UK brands and distributors source paper packaging from India for competitive conversion costs and printing. A typical first order works like this:</p>
+<ol>
+<li>Send the items, sizes and quantities you want to replace.</li>
+<li>Receive samples by courier and test them with your products.</li>
+<li>Approve samples, then confirm the order and delivery terms.</li>
+<li>Goods ship by sea to a UK port such as Felixstowe, Southampton or London Gateway, and your customs broker clears them.</li>
+</ol>
+<p>Different items, such as mailer boxes, honeycomb wrap and paper bags, can travel in one shipment. Check the import duty for your exact products with your customs broker. Our <a href="guides/import-paper-packaging-from-india.html">import guide</a> and <a href="markets/uk-europe-paper-packaging.html">UK &amp; Europe page</a> have more detail.</p>
+
+<h2>Start your switch</h2>
+<p>OXY PACK GLOBAL makes 100% paper packaging in Gujarat, India and exports to buyers in 20+ countries. We are ISO 9001 certified, work with FSC®-certified paper and make samples before bulk production. Tick your swaps above or send your requirement through the form below. We reply within one business day.</p>
+""",
+        faqs=[
+            ("Does the UK Plastic Packaging Tax apply to paper packaging?",
+             "The tax applies to packaging components where plastic is the heaviest material by weight. Packaging made mainly of paper is generally outside it, but check your specific items against HMRC guidance."),
+            ("Is honeycomb paper as protective as bubble wrap?",
+             "For many products it is, when enough layers are used and the product fits the box well. Test samples with your own products and delivery routes before switching fully."),
+            ("Is your paper packaging recyclable?",
+             "Our packaging is made from paper and corrugated board. Some food packaging uses a lining for grease or liquid resistance. Tell us your recyclability requirements and we recommend suitable options."),
+            ("Do you use FSC-certified paper?",
+             "Yes. We work with FSC®-certified paper. Tell us if you need certified material for your order."),
+            ("Can you ship paper packaging to the UK?",
+             "Yes. We ship by sea from India to UK ports, and different packaging items can be combined in one shipment."),
+            ("What is the minimum order quantity?",
+             "The MOQ depends on the item, size and printing. Share your volumes in the quote form and we confirm the MOQ with your price."),
+        ],
+        related=["honeycomb-paper-wrap","paper-courier-mailers","kraft-carry-bags"],
+    ),
 ]
