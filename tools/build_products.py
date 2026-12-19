@@ -1089,6 +1089,13 @@ GUIDE_IMG = {"import-paper-packaging-from-india": "assets/img/export-container-p
              "source-custom-boxes-from-india-usa": "assets/img/shipping-port-aerial.jpg",
              "ramadan-eid-gift-boxes-2027": "assets/img/kraft-gift-boxes.jpg",
              "plastic-free-packaging-uk": "assets/img/paper-protective-packaging-gift-box.jpg",
+             "single-use-plastic-ban-india-alternatives": "assets/img/kraft-paper-carry-bags.jpg",
+             "eu-ppwr-packaging-buyers": "assets/img/paper-packaging-warehouse.jpg",
+             "cafe-takeaway-packaging-australia": "assets/img/paper-protective-packaging-gift-box.jpg",
+             "paper-takeout-packaging-canada": "assets/img/kraft-paper-carry-bags.jpg",
+             "corrugated-box-bf-gsm-ply": "assets/img/kraft-paper-texture.jpg",
+             "paper-bags-sacks-nigeria-ghana": "assets/img/kraft-paper-carry-bags.jpg",
+             "south-africa-packaging-epr": "assets/img/export-container-port.jpg",
 }
 GUIDE_DATE = "2026-11-19"
 PROD = {p["slug"]: p for p in PRODUCTS}
@@ -1158,14 +1165,15 @@ def build_guide(g):
          [crumbs_ld(links), ld(article), faq_ld(g["faqs"])], image=img, band=False, active="", og_type="article")
 
 
-def guide_cards(prefix_link=True):
+def guide_cards(items=None):
+    items = GUIDES if items is None else items
     return "".join(
         f'<a class="ccard reveal" href="{guide_url(g)}"><img src="{GUIDE_IMG.get(g["slug"], "assets/img/og-image.jpg")}" alt="" width="1024" height="640" loading="lazy" decoding="async">'
         f'<div class="body"><span class="num">BUYER GUIDE · {g["read_time"]} MIN READ</span><h3>{e(g["h1"])}</h3><p>{e(g["intro"])}</p>'
-        f'<span class="more">Read the guide {ARROW}</span></div></a>' for g in GUIDES) + (
+        f'<span class="more">Read the guide {ARROW}</span></div></a>' for g in items) + (
         f'<div class="ccard navy reveal"><div class="body"><span class="num" style="color:var(--green-300)">ASK AN EXPERT</span>'
         f'<h3>Have a packaging question?</h3><p>Our team helps buyers choose the right paper packaging every day. Ask us anything.</p>'
-        f'<a class="more" href="contact.html">Ask our team {ARROW}</a></div></div>' if len(GUIDES) % 3 else "")
+        f'<a class="more" href="contact.html">Ask our team {ARROW}</a></div></div>' if len(items) % 3 else "")
 
 
 def build_guides_index():
@@ -1207,12 +1215,12 @@ def home_guides_section():
     return ('<!-- guides -->\n<section class="sec sec-soft">\n<div class="wrap">\n'
             '<div class="sec-head reveal"><div><p class="eyebrow">Buyer guides</p><h2 class="h2">Sourcing packaging from India? Start here.</h2></div>'
             '<a href="guides.html" class="link-u">All guides →</a></div>\n'
-            f'<div class="cgrid3">{guide_cards()}</div>\n</div>\n</section>\n<!-- /guides -->')
+            f'<div class="cgrid3">{guide_cards(GUIDES[-3:])}</div>\n</div>\n</section>\n<!-- /guides -->')
 
 
 # ---------- updates to hand-written pages ----------
 def update_root_pages():
-    for name in ["index.html", "about.html", "industries.html", "contact.html", "404.html", "corrugated-box-manufacturer-rajkot.html", "packaging-box-manufacturer-india.html", "ecommerce-packaging-india.html", "box-size-calculator.html"]:
+    for name in ["index.html", "about.html", "industries.html", "contact.html", "404.html", "corrugated-box-manufacturer-rajkot.html", "packaging-box-manufacturer-india.html", "ecommerce-packaging-india.html", "box-size-calculator.html", "container-load-calculator.html"]:
         s = read(name)
         s = FOOTER_RE.sub(lambda m: FOOTER_PRODUCTS, s)
         write(name, s)
@@ -1294,7 +1302,7 @@ def write_sitemap():
     today = date.today().isoformat()
     urls = [("", "1.0"), ("products.html", "0.9")] + [(cat_url(c), "0.8") for c in CATEGORIES] + \
            [(prod_url(p), "0.7") for p in PRODUCTS] + [("export.html", "0.9")] + [(market_url(m), "0.8") for m in MARKETS] + [("guides.html", "0.7")] + \
-           [(guide_url(g), "0.7") for g in GUIDES] + [("corrugated-box-manufacturer-rajkot.html", "0.8"), ("packaging-box-manufacturer-india.html", "0.8"), ("box-size-calculator.html", "0.8"), ("ecommerce-packaging-india.html", "0.8"), ("about.html", "0.6"), ("industries.html", "0.6"), ("contact.html", "0.8")]
+           [(guide_url(g), "0.7") for g in GUIDES] + [("corrugated-box-manufacturer-rajkot.html", "0.8"), ("packaging-box-manufacturer-india.html", "0.8"), ("industries/pharma-packaging.html", "0.8"), ("industries/namkeen-snacks-packaging.html", "0.8"), ("container-load-calculator.html", "0.8"), ("industries/sweet-box-packaging.html", "0.8"), ("industries/spice-masala-packaging.html", "0.8"), ("box-size-calculator.html", "0.8"), ("ecommerce-packaging-india.html", "0.8"), ("about.html", "0.6"), ("industries.html", "0.6"), ("contact.html", "0.8")]
     body = "\n".join(f"  <url><loc>{SITE}/{u}</loc><lastmod>{today}</lastmod><changefreq>monthly</changefreq><priority>{pr}</priority></url>"
                      for u, pr in urls)
     write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{body}\n</urlset>\n')

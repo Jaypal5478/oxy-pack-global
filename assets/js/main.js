@@ -131,6 +131,19 @@
     }
   });
 
+  // Table filter: an input[data-table-filter] filters the body rows of tables inside the same [data-filter-scope]
+  document.querySelectorAll('[data-filter-scope]').forEach(function (scope) {
+    var input = scope.querySelector('[data-table-filter]');
+    var rows = scope.querySelectorAll('tbody tr');
+    var empty = scope.querySelector('[data-filter-empty]');
+    if (!input || !rows.length) return;
+    input.addEventListener('input', function () {
+      var q = input.value.trim().toLowerCase(), shown = 0;
+      rows.forEach(function (r) { var hit = !q || r.textContent.toLowerCase().indexOf(q) !== -1; r.hidden = !hit; if (hit) shown++; });
+      if (empty) empty.hidden = shown > 0;
+    });
+  });
+
   // Generic quote brief builder ([data-brief-builder]): fields marked data-brief-label
   // become "Label: value" lines, previewed live and copied into the quote form on request.
   document.querySelectorAll('[data-brief-builder]').forEach(function (tool) {
@@ -196,8 +209,35 @@
       put('pallet', perPallet ? perPallet + ' boxes' : '–');
       put('pallets', cbm.pallets ? cbm.pallets + (cbm.pallets === 1 ? ' pallet' : ' pallets') : '–');
     }
+    // Optional container load calculator: inputs data-cont="l|w|h|unit|qty|kg", outputs [data-cont-out="c20|c40|chc|n20|n40|nhc|weight"]
+    var cont = null;
+    var CONT = { c20: [5898, 2352, 2393], c40: [12032, 2352, 2393], chc: [12032, 2352, 2698] };
+    function calcCont() {
+      if (!tool.querySelector('[data-cont]')) return;
+      var g = function (k) { var el = tool.querySelector('[data-cont="' + k + '"]'); return el ? el : null; };
+      var unit = g('unit') ? g('unit').value : 'mm';
+      var toMm = unit === 'in' ? 25.4 : unit === 'cm' ? 10 : 1;
+      var n = function (k) { var el = g(k); var v = el ? parseFloat(el.value) : NaN; return isFinite(v) && v > 0 ? v : 0; };
+      var l = n('l') * toMm, w = n('w') * toMm, h = n('h') * toMm, qty = Math.round(n('qty')), kg = n('kg');
+      var put = function (k, t) { var o = tool.querySelector('[data-cont-out="' + k + '"]'); if (o) o.textContent = t; };
+      if (!(l && w && h)) { cont = null; Object.keys(CONT).forEach(function (k) { put(k, 'enter carton size'); put('n' + k.slice(1), '–'); }); put('weight', '–'); return; }
+      cont = { mm: [Math.round(l), Math.round(w), Math.round(h)], qty: qty, cap: {} };
+      Object.keys(CONT).forEach(function (k) {
+        var d = CONT[k], up = Math.floor(d[2] / h);
+        var cap = Math.max(Math.floor(d[0] / l) * Math.floor(d[1] / w), Math.floor(d[0] / w) * Math.floor(d[1] / l)) * up;
+        cont.cap[k] = cap;
+        put(k, cap ? cap.toLocaleString('en-IN') + ' cartons' : 'carton too large');
+        var nk = 'n' + k.slice(1);
+        if (cap && qty) { var c = Math.ceil(qty / cap); put(nk, c + ' (' + Math.round(qty / (c * cap) * 100) + '% full)'); } else put(nk, qty ? '–' : 'enter quantity');
+      });
+      put('weight', qty && kg ? Math.round(qty * kg).toLocaleString('en-IN') + ' kg' : 'enter weight');
+    }
     function text() {
       var lines = [title];
+      if (cont) {
+        lines.push('Carton size: ' + cont.mm.join(' x ') + ' mm');
+        lines.push('Max cartons (theoretical): 20ft ' + cont.cap.c20 + ', 40ft ' + cont.cap.c40 + ', 40ft HC ' + cont.cap.chc);
+      }
       var ticked = {};
       fields.forEach(function (f) {
         if (f.type === 'checkbox') {
@@ -222,7 +262,7 @@
       }
       return lines.join('\n') + '\n';
     }
-    function show() { calcVol(); calcPlan(); calcCbm(); if (preview) preview.textContent = text(); }
+    function show() { calcVol(); calcPlan(); calcCbm(); calcCont(); if (preview) preview.textContent = text(); }
     tool.addEventListener('input', show);
     tool.addEventListener('change', show);
     show();

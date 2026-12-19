@@ -647,4 +647,619 @@ GUIDES = [
         ],
         related=["honeycomb-paper-wrap","paper-courier-mailers","kraft-carry-bags"],
     ),
+    dict(
+        slug="single-use-plastic-ban-india-alternatives",
+        title="Single-Use Plastic Ban in India: Paper Alternatives",
+        description="Which single-use plastic items are banned in India, and the paper packaging that replaces them: straws, cutlery, plates, cups, carry bags and wrapping film.",
+        h1="Single-Use Plastic Ban in India: Paper Alternatives for Businesses",
+        intro="India has banned a list of single-use plastic items and set thicker limits for plastic carry bags. This guide explains what the ban covers, shows a paper alternative for each item, and helps you plan the switch for your shop, restaurant or brand.",
+        read_time=7,
+        date="2026-12-09",
+        body="""
+<h2>What India's single-use plastic ban covers</h2>
+<p>Under the Plastic Waste Management (Amendment) Rules, 2021, India banned the manufacture, import, stocking, distribution, sale and use of a list of identified single-use plastic items from <strong>1 July 2022</strong>. Plastic carry bags thinner than <strong>120 microns</strong> have been banned since <strong>31 December 2022</strong>.</p>
+<p>The ban applies to businesses of every size: shops, restaurants, caterers, event organisers, brands and distributors. Many states also have their own rules, some stricter than the national list. Always check the current notifications from the Ministry of Environment, Forest and Climate Change (MoEFCC), the Central Pollution Control Board (CPCB) and your State Pollution Control Board.</p>
+
+<h2>Banned items and their paper alternatives</h2>
+<p>Search the table for an item you use today.</p>
+<div data-filter-scope>
+<input class="table-filter" type="search" data-table-filter placeholder="Search an item, e.g. straws" aria-label="Search the table">
+<table>
+<thead><tr><th>Banned plastic item</th><th>Paper alternative</th><th>Good to know</th></tr></thead>
+<tbody>
+<tr><th><b>Plastic straws</b></th><td>Paper straws</td><td>Choose a grade for cold drinks, shakes or thick juices</td></tr>
+<tr><th><b>Plastic cutlery</b><span>forks, spoons, knives</span></th><td>Wooden or moulded-fibre cutlery with paper wraps</td><td>Pair with paper napkin wraps for takeaway kits</td></tr>
+<tr><th><b>Plastic plates</b></th><td>Moulded-fibre (bagasse) plates, paper plates</td><td>Moulded fibre handles hot and oily food well</td></tr>
+<tr><th><b>Plastic cups and glasses</b></th><td>Paper cups</td><td>Single or double wall for hot drinks</td></tr>
+<tr><th><b>Plastic stirrers</b></th><td>Wooden or paper stirrers</td><td>Common in cafés and tea stalls</td></tr>
+<tr><th><b>Earbuds with plastic sticks</b></th><td>Paper-stick earbuds</td><td>Packed in paper cartons</td></tr>
+<tr><th><b>Plastic sticks for balloons, candy and ice cream</b></th><td>Paper or wooden sticks</td><td>Ask your supplier for food-contact suitable sticks</td></tr>
+<tr><th><b>Polystyrene (thermocol) for decoration</b></th><td>Paper and board decoration, honeycomb paper</td><td>Printed board displays for events and shops</td></tr>
+<tr><th><b>Wrapping and packing film</b><span>around sweet boxes, invitation cards and cigarette packets</span></th><td>Paper wrap, printed cartons, paper sleeves</td><td>A printed carton can replace both the film and the label</td></tr>
+<tr><th><b>PVC banners under 100 microns</b></th><td>Printed paper and board signage</td><td>Suits indoor displays and short events</td></tr>
+<tr><th><b>Plastic carry bags under 120 microns</b></th><td>Kraft paper carry bags, SOS grocery bags</td><td>Printed with your shop's name and logo</td></tr>
+</tbody>
+</table>
+<p class="filter-empty" data-filter-empty hidden>No matching items. Ask us about it in the quote form.</p>
+</div>
+<p>This table summarises the main items. The official notification has the full wording and any exemptions.</p>
+
+<h2>Who needs to switch</h2>
+<ul>
+<li><strong>Restaurants, cafés, cloud kitchens and caterers</strong> using plastic cutlery, plates, cups, straws and stirrers.</li>
+<li><strong>Retailers and supermarkets</strong> handing out thin plastic carry bags.</li>
+<li><strong>Sweet shops and FMCG brands</strong> wrapping boxes and packs in plastic film.</li>
+<li><strong>Event organisers and decorators</strong> using thermocol and thin PVC banners.</li>
+</ul>
+<p>Even where an item is not banned, many customers now prefer paper, so switching early can also help your brand.</p>
+
+<h2>Choose your paper alternatives</h2>
+<p>Tick the items you want to replace and we will suggest suitable paper packaging with prices. Nothing is sent until you submit the quote form.</p>
+<div class="brief-tool" data-brief-builder data-brief-title="Plastic ban switch enquiry (India)">
+<p class="bt-group-label">Items to replace</p>
+<div class="bt-checks">
+<label for="sup-c1"><input id="sup-c1" type="checkbox" value="Carry bags → kraft paper bags" data-brief-label="Alternatives wanted" checked> Carry bags → kraft paper bags</label>
+<label for="sup-c2"><input id="sup-c2" type="checkbox" value="Cups → paper cups" data-brief-label="Alternatives wanted"> Cups → paper cups</label>
+<label for="sup-c3"><input id="sup-c3" type="checkbox" value="Straws → paper straws" data-brief-label="Alternatives wanted"> Straws → paper straws</label>
+<label for="sup-c4"><input id="sup-c4" type="checkbox" value="Plates and bowls → moulded fibre" data-brief-label="Alternatives wanted"> Plates and bowls → moulded fibre</label>
+<label for="sup-c5"><input id="sup-c5" type="checkbox" value="Takeaway containers → kraft takeaway boxes" data-brief-label="Alternatives wanted"> Takeaway containers → kraft takeaway boxes</label>
+<label for="sup-c6"><input id="sup-c6" type="checkbox" value="Film wrap → printed cartons or paper wrap" data-brief-label="Alternatives wanted"> Film wrap → printed cartons or paper wrap</label>
+</div>
+<div class="bt-grid">
+<div><label for="sup-biz">Your business</label><select id="sup-biz" data-brief-label="Business type"><option>Restaurant / café / cloud kitchen</option><option>Retail shop / supermarket</option><option>Sweet shop / FMCG brand</option><option>Caterer / events</option><option>Distributor</option></select></div>
+<div><label for="sup-vol">Monthly quantity</label><input id="sup-vol" type="text" placeholder="e.g. 10,000 bags" data-brief-label="Monthly quantity"></div>
+<div><label for="sup-print">Branding</label><select id="sup-print" data-brief-label="Branding"><option>Plain is fine</option><option>Printed with our logo</option></select></div>
+<div><label for="sup-city">Delivery city</label><input id="sup-city" type="text" placeholder="e.g. Ahmedabad" data-brief-label="Delivery city"></div>
+</div>
+<pre class="bt-preview" data-brief-preview aria-live="polite"></pre>
+<button type="button" class="btn btn-green" data-brief-apply>Add these items to my quote request</button>
+</div>
+
+<h2>What to check before you switch</h2>
+<ul>
+<li><strong>Use and temperature.</strong> Hot tea, oily curries and cold shakes need different paper grades and linings. Tell your supplier how each item is used.</li>
+<li><strong>Food contact.</strong> If food or drink touches the packaging directly, say so, so suitable materials are chosen.</li>
+<li><strong>Strength.</strong> Paper carry bags come in different paper weights and handle types. Match them to the weight your customers carry.</li>
+<li><strong>Storage.</strong> Keep paper packaging dry and off the floor.</li>
+<li><strong>Cost per use.</strong> Paper can cost more per piece than thin plastic, but printed paper packaging also works as advertising for your brand.</li>
+</ul>
+
+<h2>Printing your brand on paper packaging</h2>
+<p>Paper bags, cups and cartons can be printed with your logo, colours and contact details. One or two colours on kraft paper look clean and keep costs down, while full-colour printing suits premium brands. See our <a href="products/kraft-carry-bags.html">kraft paper carry bags</a> and <a href="products/paper-cups.html">paper cups</a> for options.</p>
+
+<h2>Supply across India</h2>
+<p>Oxy Pack Global makes paper packaging in Gujarat and supplies businesses across Gujarat, Maharashtra, North India and South India. Read more on our <a href="packaging-box-manufacturer-india.html">packaging for India</a> page.</p>
+
+<h2>Start your switch</h2>
+<p>Oxy Pack Global has made 100% paper packaging since 2017. We are ISO 9001 certified, work with FSC®-certified paper and make samples before bulk production. Tick your items above or send your requirement through the form below. We reply within one business day.</p>
+""",
+        faqs=[
+            ("When did India ban single-use plastic items?",
+             "The ban on identified single-use plastic items took effect on 1 July 2022 under the Plastic Waste Management (Amendment) Rules, 2021. Plastic carry bags thinner than 120 microns have been banned since 31 December 2022."),
+            ("Which single-use plastic items are banned in India?",
+             "The list includes plastic straws, cutlery, plates, cups, stirrers, earbuds with plastic sticks, plastic sticks for balloons, candy and ice cream, polystyrene decoration, wrapping film around sweet boxes, invitation cards and cigarette packets, and PVC banners under 100 microns. Check the official notification for the full wording."),
+            ("Do state rules differ from the national ban?",
+             "Some states have their own rules, which can be stricter. Check with your State Pollution Control Board as well as CPCB and MoEFCC."),
+            ("Are paper carry bags a good replacement for plastic bags?",
+             "Yes. Kraft paper carry bags and SOS grocery bags are made from paper and can be printed with your brand. Choose a paper weight and handle that suit what your customers carry."),
+            ("Can you print our logo on paper cups and bags?",
+             "Yes. We print from your artwork and match your brand colours before production."),
+            ("What is the minimum order quantity?",
+             "The MOQ depends on size, material and printing. Share your quantity in the quote form and we confirm the MOQ with your price."),
+        ],
+        related=["kraft-carry-bags","paper-cups","paper-straws"],
+    ),
+    dict(
+        slug="eu-ppwr-packaging-buyers",
+        title="EU PPWR: What Packaging Buyers Need to Know",
+        description="The EU Packaging and Packaging Waste Regulation in plain English: key dates, recyclability, empty space, labelling and what it means for paper packaging.",
+        h1="EU PPWR: What Packaging Buyers Need to Know Before August 2026",
+        intro="The EU's Packaging and Packaging Waste Regulation (PPWR) replaces the old packaging directive with one set of rules for every EU country. This guide explains the main requirements in plain English and what they mean for businesses that buy and import packaging.",
+        read_time=7,
+        date="2026-12-10",
+        body="""
+<h2>What the PPWR is</h2>
+<p>The Packaging and Packaging Waste Regulation, <strong>Regulation (EU) 2025/40</strong>, sets common rules for packaging placed on the EU market. Because it is a regulation rather than a directive, it applies directly in every EU country, so businesses face one set of requirements instead of 27 national versions.</p>
+<p>It <strong>entered into force on 11 February 2025</strong> and its rules generally <strong>apply from 12 August 2026</strong>. Some requirements start later, and many technical details are being set through implementing and delegated acts, so the full picture will keep developing.</p>
+
+<h2>Who it affects</h2>
+<p>The regulation covers almost all packaging placed on the EU market, whatever the material and wherever it was made. It affects brands, retailers, distributors and importers. If you import packaged goods or packaging into the EU, you are likely to have obligations of your own, so check how the rules apply to your role.</p>
+
+<h2>The main requirements in brief</h2>
+<ul>
+<li><strong>Recyclability.</strong> Packaging must be designed for recycling, with performance grades and later dates by which packaging must reach set recyclability levels.</li>
+<li><strong>Minimising packaging.</strong> Packaging weight and volume should be kept to what is needed, and there are limits on empty space in some grouped, transport and e-commerce packaging.</li>
+<li><strong>Labelling.</strong> Harmonised labels will show what packaging is made of to help consumers sort it correctly.</li>
+<li><strong>Recycled content.</strong> Minimum recycled content targets apply to plastic packaging.</li>
+<li><strong>Reuse.</strong> Reuse targets apply to certain transport, grouped and beverage packaging.</li>
+<li><strong>Restrictions on some single-use formats.</strong> Certain single-use packaging formats face restrictions in specific uses.</li>
+<li><strong>Substances.</strong> There are limits on certain substances in packaging, including in some food-contact packaging.</li>
+</ul>
+<p>This is a high-level summary, not legal advice. For the full text and the latest guidance, use the official EU sources: the EUR-Lex record of Regulation (EU) 2025/40 and the European Commission's packaging waste pages.</p>
+
+<h2>What it means for paper packaging</h2>
+<p>Paper and corrugated board are among the most widely collected and recycled packaging materials in Europe, which helps under the recyclability rules. Paper packaging still needs care:</p>
+<ul>
+<li>Plastic laminations, windows and heavy coatings can make paper harder to recycle.</li>
+<li>Right-sizing boxes reduces empty space, material and freight at the same time.</li>
+<li>Clear specifications for board, inks and adhesives help you answer questions from your customers and compliance teams.</li>
+</ul>
+
+<h2>Check your readiness</h2>
+<p>Tick the areas you want help with and we will include them in your quote. Nothing is sent until you submit the quote form.</p>
+<div class="brief-tool" data-brief-builder data-brief-title="EU packaging (PPWR) enquiry">
+<p class="bt-group-label">Help wanted with</p>
+<div class="bt-checks">
+<label for="ppwr-c1"><input id="ppwr-c1" type="checkbox" value="Right-sizing boxes to reduce empty space" data-brief-label="PPWR topics" checked> Right-sizing boxes to reduce empty space</label>
+<label for="ppwr-c2"><input id="ppwr-c2" type="checkbox" value="Replacing plastic packaging with paper" data-brief-label="PPWR topics"> Replacing plastic packaging with paper</label>
+<label for="ppwr-c3"><input id="ppwr-c3" type="checkbox" value="Avoiding plastic laminations and windows" data-brief-label="PPWR topics"> Avoiding plastic laminations and windows</label>
+<label for="ppwr-c4"><input id="ppwr-c4" type="checkbox" value="Material specifications for each packaging item" data-brief-label="PPWR topics"> Material specifications for each item</label>
+<label for="ppwr-c5"><input id="ppwr-c5" type="checkbox" value="FSC-certified paper" data-brief-label="PPWR topics"> FSC®-certified paper</label>
+</div>
+<div class="bt-grid">
+<div><label for="ppwr-country">Country</label><input id="ppwr-country" type="text" placeholder="e.g. Germany" data-brief-label="EU country"></div>
+<div><label for="ppwr-items">Packaging items</label><input id="ppwr-items" type="text" placeholder="e.g. mailer boxes, carry bags" data-brief-label="Packaging items"></div>
+<div><label for="ppwr-vol">Annual volume</label><input id="ppwr-vol" type="text" placeholder="e.g. 100,000 boxes" data-brief-label="Annual volume"></div>
+<div><label for="ppwr-samples">Samples</label><select id="ppwr-samples" data-brief-label="Samples"><option>Yes, send samples</option><option>Price first</option></select></div>
+</div>
+<pre class="bt-preview" data-brief-preview aria-live="polite"></pre>
+<button type="button" class="btn btn-green" data-brief-apply>Add this to my quote request</button>
+</div>
+
+<h2>Practical steps for buyers</h2>
+<ol>
+<li>List every packaging item you place on the EU market and what it is made of.</li>
+<li>Identify items that combine materials, such as paper with plastic windows or laminations.</li>
+<li>Check box sizes against your products to find empty space you can remove.</li>
+<li>Ask suppliers for clear material specifications.</li>
+<li>Follow the implementing and delegated acts as they are published, and plan changes well before the dates that apply to you.</li>
+</ol>
+
+<h2>Sourcing paper packaging from India for the EU</h2>
+<p>EU brands and importers source boxes, cartons, bags and paper protective packaging from India for competitive conversion costs and printing. Goods ship by sea to major EU ports, and different items can travel in one shipment. See our <a href="markets/uk-europe-paper-packaging.html">UK &amp; Europe page</a> and our <a href="guides/import-paper-packaging-from-india.html">import guide</a>.</p>
+
+<h2>Start your review</h2>
+<p>Oxy Pack Global makes 100% paper packaging in Gujarat, India and exports to buyers in 20+ countries. We are ISO 9001 certified, work with FSC®-certified paper and make samples before bulk production. Tick your topics above or send your requirement through the form below. We reply within one business day.</p>
+""",
+        faqs=[
+            ("When does the EU PPWR apply?",
+             "Regulation (EU) 2025/40 entered into force on 11 February 2025, and its rules generally apply from 12 August 2026. Some requirements start later, and many technical details are set through implementing and delegated acts."),
+            ("Does the PPWR apply to packaging made outside the EU?",
+             "Yes. It covers packaging placed on the EU market wherever it was made, so importers and brands selling in the EU need to check their obligations."),
+            ("Is paper packaging affected by the PPWR?",
+             "Yes. All packaging materials are covered. Paper is widely recycled, but plastic windows, laminations and heavy coatings can make it harder to recycle, and empty-space rules apply to some packaging."),
+            ("Does the PPWR ban plastic packaging?",
+             "No. It sets requirements for all packaging and restricts certain single-use formats in specific uses. Check the official text for the formats that apply to your products."),
+            ("Can you help us reduce empty space in our boxes?",
+             "Yes. We make boxes to your product dimensions, which reduces empty space, material and freight. Send your product sizes in the quote form."),
+            ("What is the minimum order quantity?",
+             "The MOQ depends on size, material and printing. Share your quantity in the quote form and we confirm the MOQ with your price."),
+        ],
+        related=["printed-mailer-boxes","honeycomb-paper-wrap","corrugated-export-cartons"],
+    ),
+    dict(
+        slug="cafe-takeaway-packaging-australia",
+        title="Café & Takeaway Packaging in Australia: Paper Guide",
+        description="Paper cups, bowls, takeaway boxes and bags for Australian cafés and food businesses as states phase out single-use plastics, plus sourcing from India.",
+        h1="Café & Takeaway Packaging in Australia: Paper Cups, Boxes and Bagasse",
+        intro="Australian states and territories are phasing out single-use plastics, and cafés, restaurants and food service distributors need reliable paper alternatives. This guide covers what to switch, how to choose the right paper packaging, and how to source it from India.",
+        read_time=7,
+        date="2026-12-12",
+        body="""
+<h2>Why Australian cafés are switching to paper</h2>
+<p>Every Australian state and territory has banned lightweight plastic shopping bags, and states are phasing out single-use plastic items such as straws, cutlery, plates and polystyrene food containers. Each state has its own list and timeline, so the rules a café in Sydney follows can differ from one in Perth.</p>
+<p>Customers also expect cafés and takeaway shops to cut plastic. Paper cups, bowls, boxes and bags meet both needs. Check the current rules with your state or territory environment department.</p>
+
+<h2>What to switch</h2>
+<ul>
+<li><strong>Cups.</strong> Paper cups for hot and cold drinks, with single or double walls.</li>
+<li><strong>Bowls and containers.</strong> Paper bowls for soups and salads, and moulded-fibre (bagasse) containers for hot meals.</li>
+<li><strong>Takeaway boxes.</strong> Kraft takeaway boxes for burgers, fries, wraps and sandwiches.</li>
+<li><strong>Plates.</strong> Moulded-fibre plates for catering and events.</li>
+<li><strong>Straws.</strong> Paper straws for cold drinks.</li>
+<li><strong>Bags.</strong> Kraft paper carry bags for takeaway orders.</li>
+</ul>
+
+<h2>Choosing the right paper packaging</h2>
+<ul>
+<li><strong>Hot, oily or wet food.</strong> Tell your supplier what the food is and how hot it gets, so the right paper and lining are chosen.</li>
+<li><strong>Lids and fit.</strong> Make sure cups and bowls match their lids. Test samples before you order in bulk.</li>
+<li><strong>Branding.</strong> Printed cups, boxes and bags turn every order into advertising for your café.</li>
+<li><strong>Storage.</strong> Paper packaging should be stored dry and off the floor.</li>
+</ul>
+
+<h2>Build your starter pack</h2>
+<p>Tick what your café needs and we will put together samples and prices. Nothing is sent until you submit the quote form.</p>
+<div class="brief-tool" data-brief-builder data-brief-title="Australian café packaging enquiry" data-brief-country="Australia">
+<p class="bt-group-label">Items you need</p>
+<div class="bt-checks">
+<label for="au-c1"><input id="au-c1" type="checkbox" value="Paper cups for hot drinks" data-brief-label="Starter pack" checked> Paper cups for hot drinks</label>
+<label for="au-c2"><input id="au-c2" type="checkbox" value="Cup lids" data-brief-label="Starter pack" checked> Cup lids</label>
+<label for="au-c3"><input id="au-c3" type="checkbox" value="Paper bowls" data-brief-label="Starter pack"> Paper bowls</label>
+<label for="au-c4"><input id="au-c4" type="checkbox" value="Kraft takeaway boxes" data-brief-label="Starter pack"> Kraft takeaway boxes</label>
+<label for="au-c5"><input id="au-c5" type="checkbox" value="Moulded-fibre plates and containers" data-brief-label="Starter pack"> Moulded-fibre plates and containers</label>
+<label for="au-c6"><input id="au-c6" type="checkbox" value="Paper straws" data-brief-label="Starter pack"> Paper straws</label>
+<label for="au-c7"><input id="au-c7" type="checkbox" value="Kraft paper carry bags" data-brief-label="Starter pack"> Kraft paper carry bags</label>
+</div>
+<div class="bt-grid">
+<div><label for="au-biz">Your business</label><select id="au-biz" data-brief-label="Business type"><option>Café</option><option>Restaurant / takeaway</option><option>Food service distributor</option><option>Caterer</option></select></div>
+<div><label for="au-cups">Cups per month</label><input id="au-cups" type="text" placeholder="e.g. 10,000" data-brief-label="Cups per month"></div>
+<div><label for="au-print">Branding</label><select id="au-print" data-brief-label="Branding"><option>Printed with our logo</option><option>Plain is fine</option></select></div>
+<div><label for="au-city">Deliver to</label><select id="au-city" data-brief-label="Deliver to"><option>Sydney</option><option>Melbourne</option><option>Brisbane</option><option>Perth</option><option>Adelaide</option><option>New Zealand</option><option>Other</option></select></div>
+</div>
+<pre class="bt-preview" data-brief-preview aria-live="polite"></pre>
+<button type="button" class="btn btn-green" data-brief-apply>Add my starter pack to the quote request</button>
+</div>
+
+<h2>Sourcing café packaging from India</h2>
+<p>Australian cafés, distributors and food brands buy paper packaging from India for competitive conversion costs and custom printing. The India–Australia Economic Cooperation and Trade Agreement (ECTA), in force since 29 December 2022, removed Australian tariffs on most goods from India. Check the duty and rules of origin for your exact products with your customs broker.</p>
+<p>Different items, such as cups, boxes and bags, can travel together in one shipment to Australian ports. See our <a href="markets/australia-nz-paper-packaging.html">Australia &amp; New Zealand page</a> for more.</p>
+
+<h2>Plan your order</h2>
+<ol>
+<li>Send the items, sizes, quantities and artwork.</li>
+<li>Receive samples by courier and test them with your menu.</li>
+<li>Approve samples, then confirm the order and delivery terms.</li>
+<li>Goods ship by sea to your nearest Australian port.</li>
+</ol>
+<p>Order well before you run low, especially before busy summer and holiday trading.</p>
+
+<h2>Start your order</h2>
+<p>Oxy Pack Global makes 100% paper packaging in Gujarat, India and exports to buyers in 20+ countries. We are ISO 9001 certified, work with FSC®-certified paper and make samples before bulk production. Build your starter pack above or send your requirement through the form below. We reply within one business day.</p>
+""",
+        faqs=[
+            ("Are single-use plastics banned in Australia?",
+             "Every state and territory has banned lightweight plastic shopping bags, and states are phasing out items such as plastic straws, cutlery, plates and polystyrene food containers on their own timelines. Check the rules with your state or territory."),
+            ("Which paper packaging does a café need?",
+             "Most cafés need paper cups and lids, paper bowls, kraft takeaway boxes, paper straws and paper carry bags. Moulded-fibre plates and containers suit hot meals and catering."),
+            ("Can you print our café logo on cups and boxes?",
+             "Yes. We print cups, boxes and bags from your artwork and match your brand colours before production."),
+            ("Does the India–Australia trade agreement reduce duty on packaging?",
+             "The ECTA, in force since 29 December 2022, removed Australian tariffs on most goods from India. Check the duty and rules of origin for your exact products with your customs broker."),
+            ("Can you ship to New Zealand as well?",
+             "Yes. We ship to both Australia and New Zealand by sea."),
+            ("What is the minimum order quantity?",
+             "The MOQ depends on size, material and printing. Share your quantity in the quote form and we confirm the MOQ with your price."),
+        ],
+        related=["paper-cups","kraft-takeaway-boxes","moulded-fibre-tableware"],
+    ),
+    dict(
+        slug="paper-takeout-packaging-canada",
+        title="Paper Takeout Packaging for Restaurants in Canada",
+        description="How Canadian restaurants and cafés can switch to paper takeout packaging: the single-use plastic rules, paper swaps for each item and sourcing from India.",
+        h1="Paper Takeout Packaging for Restaurants in Canada",
+        intro="Canadian restaurants, cafés and food service distributors are replacing plastic takeout items with paper. This guide explains the rules behind the change, matches each menu item to a paper option, and covers what to check before you order.",
+        read_time=7,
+        date="2026-12-16",
+        body="""
+<h2>Why Canadian food businesses are moving to paper</h2>
+<p>Restrictions on single-use plastics, customer expectations and the wish for a cleaner brand image are all pushing restaurants towards paper takeout packaging. Paper bags, boxes, bowls, cups and straws now cover most of what a takeout menu needs.</p>
+
+<h2>The rules in brief</h2>
+<ul>
+<li><strong>Federal regulations.</strong> Canada's Single-use Plastics Prohibition Regulations (SOR/2022-138) phased in restrictions from December 2022 on certain single-use plastic checkout bags, cutlery, foodservice ware made from or containing problematic plastics, ring carriers, stir sticks and straws, with some exceptions.</li>
+<li><strong>Legal challenge.</strong> The regulations have been the subject of legal challenge. Check the current status with Environment and Climate Change Canada before you make decisions based on them.</li>
+<li><strong>Provinces and cities.</strong> Some provinces and municipalities have their own rules on bags, foodservice ware and straws. Check the rules where you operate.</li>
+</ul>
+<p>Whatever the legal position, many restaurants are switching to paper because their customers prefer it.</p>
+
+<h2>Match your menu to paper packaging</h2>
+<table>
+<thead><tr><th>Menu item</th><th>Paper option</th><th>Good to know</th></tr></thead>
+<tbody>
+<tr><th><b>Burgers and sandwiches</b></th><td>Kraft takeaway boxes, greaseproof wrapping paper</td><td>Ask for grease resistance for oily food</td></tr>
+<tr><th><b>Soups, curries and bowls</b></th><td>Paper bowls and soup containers</td><td>Choose a lining suitable for hot liquids</td></tr>
+<tr><th><b>Salads and mains</b></th><td>Kraft takeaway boxes, moulded-fibre containers</td><td>Moulded fibre is stiff and handles moist food</td></tr>
+<tr><th><b>Pizza</b></th><td>Corrugated pizza boxes</td><td>Printed with your brand</td></tr>
+<tr><th><b>Hot and cold drinks</b></th><td>Paper cups, paper straws</td><td>Single or double wall cups for hot drinks</td></tr>
+<tr><th><b>Orders to carry</b></th><td>Kraft paper carry bags</td><td>Flat or twisted handles, printed</td></tr>
+</tbody>
+</table>
+
+<h2>Build your packaging list</h2>
+<p>Tick what is on your menu and we will suggest paper packaging and prices. Nothing is sent until you submit the quote form.</p>
+<div class="brief-tool" data-brief-builder data-brief-title="Canada takeout packaging enquiry" data-brief-country="Canada">
+<p class="bt-group-label">Menu items to pack</p>
+<div class="bt-checks">
+<label for="ca-m1"><input id="ca-m1" type="checkbox" value="Burgers and sandwiches → kraft boxes, wrap" data-brief-label="Menu items" checked> Burgers and sandwiches</label>
+<label for="ca-m2"><input id="ca-m2" type="checkbox" value="Soups and curries → paper bowls" data-brief-label="Menu items"> Soups and curries</label>
+<label for="ca-m3"><input id="ca-m3" type="checkbox" value="Salads and mains → takeaway boxes, moulded fibre" data-brief-label="Menu items"> Salads and mains</label>
+<label for="ca-m4"><input id="ca-m4" type="checkbox" value="Pizza → corrugated pizza boxes" data-brief-label="Menu items"> Pizza</label>
+<label for="ca-m5"><input id="ca-m5" type="checkbox" value="Hot and cold drinks → paper cups, straws" data-brief-label="Menu items" checked> Hot and cold drinks</label>
+<label for="ca-m6"><input id="ca-m6" type="checkbox" value="Carry-out orders → kraft paper bags" data-brief-label="Menu items" checked> Carry-out bags</label>
+</div>
+<div class="bt-grid">
+<div><label for="ca-biz">Your business</label><select id="ca-biz" data-brief-label="Business type"><option>Restaurant</option><option>Café or coffee shop</option><option>Restaurant chain</option><option>Food service distributor</option><option>Caterer</option></select></div>
+<div><label for="ca-vol">Orders per month</label><input id="ca-vol" type="text" placeholder="e.g. 8,000" data-brief-label="Orders per month"></div>
+<div><label for="ca-print">Branding</label><select id="ca-print" data-brief-label="Branding"><option>Plain is fine</option><option>Printed with our logo</option></select></div>
+<div><label for="ca-city">City or province</label><input id="ca-city" type="text" placeholder="e.g. Toronto, Ontario" data-brief-label="City or province"></div>
+</div>
+<pre class="bt-preview" data-brief-preview aria-live="polite"></pre>
+<button type="button" class="btn btn-green" data-brief-apply>Add my list to the quote request</button>
+</div>
+
+<h2>What to check before you switch</h2>
+<ul>
+<li><strong>Heat, grease and moisture.</strong> Tell your supplier what the food is and how hot, oily or wet it gets, so the right paper and lining are used.</li>
+<li><strong>Delivery time.</strong> Test samples with your real dishes over a typical delivery time, including stacking in the bag.</li>
+<li><strong>Lids and fit.</strong> Check that lids, cups and bowls fit together and seal well enough for your menu.</li>
+<li><strong>Recycling and composting.</strong> Local programmes differ. If you want to make a claim, check what your municipality accepts and keep the claim specific.</li>
+<li><strong>Storage.</strong> Keep paper packaging dry and off the floor.</li>
+</ul>
+
+<h2>Sourcing paper takeout packaging from India</h2>
+<p>Many food service distributors and restaurant groups source paper packaging from India for competitive conversion costs and printing. A first order usually works like this:</p>
+<ol>
+<li>Send the items, sizes and quantities you need.</li>
+<li>Receive samples by courier and test them with your food.</li>
+<li>Approve samples and confirm the order and delivery terms.</li>
+<li>Goods ship by sea to a Canadian port such as Vancouver, Montreal or Halifax, and your customs broker clears them.</li>
+</ol>
+<p>Different items can travel together in one shipment. Check the import duty for your exact products with your customs broker. See our <a href="markets/usa-canada-paper-packaging.html">USA &amp; Canada page</a> and <a href="guides/import-paper-packaging-from-india.html">import guide</a> for more.</p>
+
+<h2>Start your switch</h2>
+<p>Oxy Pack Global makes paper cups, bowls, takeaway boxes, pizza boxes, paper straws and carry bags in Gujarat, India, and exports to buyers in 20+ countries. We are ISO 9001 certified, work with FSC®-certified paper and make samples before bulk production. Tick your menu items above or send your requirement through the form below. We reply within one business day.</p>
+""",
+        faqs=[
+            ("Are plastic takeout containers banned in Canada?",
+             "Canada's Single-use Plastics Prohibition Regulations restrict certain single-use plastic items, including some foodservice ware, checkout bags, cutlery, stir sticks and straws. The regulations have been the subject of legal challenge, so check the current status with Environment and Climate Change Canada and your local rules."),
+            ("Can paper containers hold hot soup and oily food?",
+             "Yes, when the right paper and lining are used. Tell us the food, temperature and delivery time, and test samples with your real dishes."),
+            ("Can you print our restaurant logo on bags, cups and boxes?",
+             "Yes. We print from your artwork and match your brand colours before production."),
+            ("Do you ship to Canada?",
+             "Yes. We ship by sea from India to Canadian ports, and different packaging items can be combined in one shipment."),
+            ("Can I see samples before ordering?",
+             "Yes. We send samples for approval before bulk production starts."),
+            ("What is the minimum order quantity?",
+             "The MOQ depends on the item, size, material and printing. Share your volumes in the quote form and we confirm the MOQ with your price."),
+        ],
+        related=["kraft-takeaway-boxes","paper-bowls-soup-containers","paper-cups"],
+    ),
+    dict(
+        slug="corrugated-box-bf-gsm-ply",
+        title="BF, GSM and Ply Explained: Specify a Corrugated Box",
+        description="BF, GSM and ply explained in plain language: how bursting factor and paper weight set box strength, plus a spec template to copy into your next box RFQ.",
+        h1="BF, GSM and Ply Explained: How to Specify a Corrugated Box",
+        intro="Corrugated box quotes in India are full of terms like 18 BF, 150 GSM and 5 ply. This guide explains what each one means, how they combine into a box's strength, and gives you a spec template so every supplier quotes the same box.",
+        read_time=7,
+        date="2026-12-17",
+        body="""
+<h2>The three numbers that define a corrugated box</h2>
+<p>A corrugated box is made from layers of kraft paper. Three numbers describe that paper and how it is combined.</p>
+<ul>
+<li><strong>GSM</strong> (grams per square metre) is the weight of the paper. Heavier paper is thicker and usually stronger, and it costs more because paper is bought by weight.</li>
+<li><strong>BF</strong> (bursting factor) is a rating of the paper's strength for its weight. Paper is commonly sold in grades such as 16, 18, 20, 22 and 28 BF. Higher BF paper resists bursting better at the same GSM.</li>
+<li><strong>Ply</strong> is the number of paper layers in the board: 3 ply has two flat liners and one fluted layer, 5 ply has three liners and two flutes, and 7 ply has four liners and three flutes.</li>
+</ul>
+<p>Together, these decide how much load a box carries, how well it stacks and what it costs.</p>
+
+<h2>How BF and GSM relate to bursting strength</h2>
+<p>Bursting strength (BS) is the pressure the board withstands before it bursts, usually stated in kg/cm². A common rule of thumb used in the Indian corrugation industry estimates the bursting strength a paper contributes as:</p>
+<p><strong>Bursting strength (kg/cm²) ≈ BF x GSM / 1000</strong></p>
+<p>For example, a 150 GSM, 18 BF liner contributes roughly 18 x 150 / 1000 = 2.7 kg/cm². Board strength builds up from its layers, so suppliers estimate the board's total from the liners and flutes together, and confirm it by testing. Treat this formula as an approximation for comparing papers, not as a test result.</p>
+<table>
+<thead><tr><th>Liner paper</th><th>Approx. bursting strength</th><th>Good to know</th></tr></thead>
+<tbody>
+<tr><th><b>120 GSM, 16 BF</b><span>Light liner</span></th><td>about 1.9 kg/cm²</td><td>Light inner cartons and small, light products</td></tr>
+<tr><th><b>150 GSM, 18 BF</b><span>Common liner</span></th><td>about 2.7 kg/cm²</td><td>A frequent choice for general shipping boxes</td></tr>
+<tr><th><b>180 GSM, 20 BF</b><span>Stronger liner</span></th><td>about 3.6 kg/cm²</td><td>Heavier products and higher stacking</td></tr>
+<tr><th><b>200 GSM, 22 BF</b><span>Heavy liner</span></th><td>about 4.4 kg/cm²</td><td>Export and heavy-duty cartons</td></tr>
+</tbody>
+</table>
+
+<h2>How plies and flutes combine</h2>
+<p>The fluted layers give a corrugated box its stiffness and cushioning. Flute types differ in height: A and C flutes are taller and cushion better, B flute is shorter and crush-resistant, and E flute is thin and prints well. A 5 ply board might combine a B and a C flute, for example.</p>
+<p>Adding plies adds strength and stacking resistance, but also weight and cost. Our <a href="guides/3-ply-vs-5-ply-vs-7-ply-corrugated-boxes.html">3 ply vs 5 ply vs 7 ply guide</a> explains which grade suits which products, and the <a href="box-size-calculator.html">box size &amp; CBM calculator</a> suggests a starting grade from your box's weight.</p>
+
+<h2>A spec template for your next box RFQ</h2>
+<p>Copy this into your request so every supplier quotes the same box. Leave any line blank and ask the supplier to recommend it.</p>
+<table>
+<thead><tr><th>Item</th><th>What to write</th><th>Example</th></tr></thead>
+<tbody>
+<tr><th><b>Box style</b></th><td>Regular slotted carton, die-cut, mailer</td><td>Regular slotted carton</td></tr>
+<tr><th><b>Inside size</b></th><td>Length x width x height in mm</td><td>400 x 300 x 250 mm</td></tr>
+<tr><th><b>Ply and flute</b></th><td>Number of plies and flute types</td><td>5 ply, B + C flute</td></tr>
+<tr><th><b>Liner paper</b></th><td>GSM and BF of each liner</td><td>150 GSM, 18 BF</td></tr>
+<tr><th><b>Fluting paper</b></th><td>GSM and BF of each flute</td><td>120 GSM, 16 BF</td></tr>
+<tr><th><b>Strength target</b></th><td>Bursting strength or stacking load, if known</td><td>Stacks 6 high in a warehouse</td></tr>
+<tr><th><b>Printing</b></th><td>Colours, sides and artwork</td><td>1 colour, two sides</td></tr>
+<tr><th><b>Quantity and delivery</b></th><td>Order quantity, repeat volume, delivery city</td><td>5,000 boxes a month, Ahmedabad</td></tr>
+</tbody>
+</table>
+
+<h2>Build your box spec</h2>
+<p>Choose your options below. The builder turns them into a spec for our team. Nothing is sent until you submit the quote form.</p>
+<div class="brief-tool" data-brief-builder data-brief-title="Corrugated box spec (BF / GSM guide)">
+<div class="bt-grid">
+<div><label for="bf-ply">Ply</label><select id="bf-ply" data-brief-label="Ply"><option>3 ply</option><option selected>5 ply</option><option>7 ply</option><option>Please recommend</option></select></div>
+<div><label for="bf-lgsm">Liner GSM</label><select id="bf-lgsm" data-brief-label="Liner GSM"><option>120 GSM</option><option selected>150 GSM</option><option>180 GSM</option><option>200 GSM</option><option>Please recommend</option></select></div>
+<div><label for="bf-lbf">Liner BF</label><select id="bf-lbf" data-brief-label="Liner BF"><option>16 BF</option><option selected>18 BF</option><option>20 BF</option><option>22 BF</option><option>28 BF</option><option>Please recommend</option></select></div>
+<div><label for="bf-fluting">Fluting paper</label><select id="bf-fluting" data-brief-label="Fluting paper"><option selected>120 GSM, 16 BF</option><option>140 GSM, 18 BF</option><option>Please recommend</option></select></div>
+<div><label for="bf-flute">Flute type</label><select id="bf-flute" data-brief-label="Flute type"><option>B flute</option><option>C flute</option><option selected>B + C flute</option><option>E flute</option><option>Please recommend</option></select></div>
+<div><label for="bf-size">Inside size (L x W x H mm)</label><input id="bf-size" type="text" placeholder="e.g. 400 x 300 x 250" data-brief-label="Inside size (mm)"></div>
+<div><label for="bf-qty">Quantity</label><input id="bf-qty" type="text" placeholder="e.g. 5,000 boxes" data-brief-label="Quantity"></div>
+<div><label for="bf-print">Printing</label><select id="bf-print" data-brief-label="Printing"><option>Plain</option><option>1–2 colours</option><option>Full colour</option></select></div>
+</div>
+<p class="bt-note">Not sure? Choose "Please recommend" and tell us what goes inside. We suggest a construction and confirm it on samples.</p>
+<pre class="bt-preview" data-brief-preview aria-live="polite"></pre>
+<button type="button" class="btn btn-green" data-brief-apply>Add this spec to my quote request</button>
+</div>
+
+<h2>Common specification mistakes</h2>
+<ul>
+<li><strong>Comparing per-kg rates without the spec.</strong> A low rate on heavier paper can cost more per box. Convert every quote to a price per box. Our <a href="guides/corrugated-box-price-india.html">corrugated box price guide</a> shows how.</li>
+<li><strong>Specifying GSM but not BF.</strong> Two papers of the same GSM can differ a lot in strength. State both.</li>
+<li><strong>Adding plies instead of improving paper.</strong> Sometimes a better liner on 3 ply does the job of a heavier 5 ply. Test samples before deciding.</li>
+<li><strong>Ignoring stacking and humidity.</strong> Boxes stacked high or stored in humid warehouses need extra strength. Tell your supplier how boxes are stored and shipped.</li>
+<li><strong>Mixing up inside and outside sizes.</strong> Always say which you are giving. Inside sizes describe the space your product needs.</li>
+</ul>
+
+<h2>Start with a sample</h2>
+<p>Oxy Pack Global makes corrugated boxes in Gondal, Rajkot (Gujarat) to your exact size and specification, and supplies businesses across India. We are ISO 9001 certified, work with FSC®-certified paper and make a sample before bulk production. Use the spec builder above or the form below. We reply within one business day with a recommended specification and a price per box.</p>
+""",
+        faqs=[
+            ("What does BF mean in a corrugated box?",
+             "BF stands for bursting factor, a rating of kraft paper's strength relative to its weight. Paper is commonly sold in grades such as 16, 18, 20, 22 and 28 BF. Higher BF paper resists bursting better at the same GSM."),
+            ("What is GSM in corrugated board?",
+             "GSM means grams per square metre, the weight of the paper. Heavier paper is generally thicker and stronger, and costs more because paper is bought by weight."),
+            ("How do I calculate bursting strength from BF and GSM?",
+             "A common rule of thumb is bursting strength (kg/cm²) ≈ BF x GSM / 1000 for each paper. For example, a 150 GSM, 18 BF liner gives about 2.7 kg/cm². Use it to compare papers, and confirm the board's strength by testing."),
+            ("Which is better: higher GSM or higher BF?",
+             "It depends on the product and route. Higher GSM adds thickness and stiffness, while higher BF adds strength without as much extra weight. A supplier can recommend a balance and confirm it on samples."),
+            ("How many plies does my box need?",
+             "As a starting point, 3 ply suits light products, 5 ply suits medium to heavy loads and export cartons, and 7 ply suits heavy and bulky goods. The paper grade, stacking and transport also matter."),
+            ("What is the minimum order quantity for custom boxes?",
+             "The MOQ depends on size, material and printing. Plain boxes usually have lower minimums than printed ones. Share your quantity in the quote form and we confirm the MOQ with your price."),
+        ],
+        related=["corrugated-export-cartons","heavy-duty-boxes","printed-mailer-boxes"],
+    ),
+    dict(
+        slug="paper-bags-sacks-nigeria-ghana",
+        title="Importing Paper Bags and Sacks into Nigeria & Ghana",
+        description="For millers, FMCG brands and retailers in Nigeria and Ghana: multiwall sack plies and fill weights, valve or open-mouth, printing and shipping from India.",
+        h1="Importing Paper Bags and Multiwall Sacks into Nigeria & Ghana",
+        intro="Flour mills, feed producers, FMCG brands and retailers across Nigeria and Ghana use paper sacks and bags every day. This guide explains how to specify multiwall sacks and carry bags, and how they are shipped from India to Lagos and Tema.",
+        read_time=7,
+        date="2026-12-18",
+        body="""
+<h2>Why buyers in West Africa use paper sacks and bags</h2>
+<p>Paper sacks are widely used for flour, sugar, cement, animal feed, seeds and other dry goods because they are strong, breathable when needed and easy to print. Paper carry bags are popular with supermarkets and retailers that want a branded alternative to plastic bags.</p>
+<p>Plastic rules are also tightening in parts of the region. Lagos State, for example, has moved to ban polystyrene food packs and single-use plastics, which is pushing businesses to look at paper alternatives. Check the current rules for your state and product.</p>
+
+<h2>Multiwall sacks: plies and fill weights</h2>
+<p>A multiwall sack is made from two or more layers of strong kraft paper. More plies add strength for heavier fills and rougher handling.</p>
+<table>
+<thead><tr><th>Construction</th><th>Typical use</th><th>Good to know</th></tr></thead>
+<tbody>
+<tr><th><b>2 ply</b><span>Two paper layers</span></th><td>Lighter fills, around 10–25 kg</td><td>Suits careful handling and short routes</td></tr>
+<tr><th><b>3 ply</b><span>Three paper layers</span></th><td>Common for 25 kg fills</td><td>A frequent choice for flour, feed and sugar</td></tr>
+<tr><th><b>4 ply</b><span>Four paper layers</span></th><td>Heavier fills, up to around 50 kg</td><td>For heavy products and rough handling</td></tr>
+</tbody>
+</table>
+<p>The right construction also depends on the product's density, how sacks are filled and stacked, and how far they travel. We confirm it on samples filled with your product.</p>
+
+<h2>Valve or open-mouth sacks</h2>
+<ul>
+<li><strong>Valve sacks</strong> are filled through a small valve in one corner and close themselves under the weight of the product. They suit automatic filling of powders such as cement, flour and premixes.</li>
+<li><strong>Open-mouth sacks</strong> are open at the top and are closed by sewing or gluing after filling. They suit feed, grains, seeds and products filled by hand or on simpler lines.</li>
+</ul>
+<p>Tell us how your filling line works and we will recommend a style.</p>
+
+<h2>Paper carry bags for retail</h2>
+<p>Kraft carry bags with twisted or flat paper handles, and SOS grocery bags without handles, are used by supermarkets, pharmacies, fashion stores and restaurants. They can be printed with your brand in one or more colours. Share the sizes and weights your customers carry, so the bag and handle strength match.</p>
+
+<h2>Printing and branding</h2>
+<p>Sacks and bags are usually printed by flexo in one to several colours. For sacks, include the product name, net weight, batch or date area and any information your regulator requires. Send vector artwork, and approve a printed sample before bulk production. Check the labelling and product standards that apply to your goods with the relevant authority in Nigeria or Ghana.</p>
+
+<h2>Build your sack or bag enquiry</h2>
+<p>Choose your options below. The builder turns them into a brief for our export team. Nothing is sent until you submit the quote form.</p>
+<div class="brief-tool" data-brief-builder data-brief-title="West Africa paper sack / bag enquiry" data-brief-country="Nigeria">
+<div class="bt-grid">
+<div><label for="ng-type">Product</label><select id="ng-type" data-brief-label="Product"><option selected>Multiwall paper sack</option><option>Kraft carry bag with handles</option><option>SOS grocery bag</option></select></div>
+<div><label for="ng-fill">Fill weight</label><select id="ng-fill" data-brief-label="Fill weight"><option>10 kg</option><option selected>25 kg</option><option>50 kg</option><option>Not a sack / other</option></select></div>
+<div><label for="ng-ply">Plies</label><select id="ng-ply" data-brief-label="Plies"><option>2 ply</option><option selected>3 ply</option><option>4 ply</option><option>Please recommend</option></select></div>
+<div><label for="ng-style">Sack style</label><select id="ng-style" data-brief-label="Sack style"><option>Valve</option><option selected>Open mouth</option><option>Not sure</option></select></div>
+<div><label for="ng-print">Printing</label><select id="ng-print" data-brief-label="Printing"><option>Plain</option><option selected>1–2 colours</option><option>3–4 colours</option></select></div>
+<div><label for="ng-qty">Quantity</label><input id="ng-qty" type="text" placeholder="e.g. 50,000 sacks" data-brief-label="Quantity"></div>
+<div><label for="ng-port">Deliver to</label><select id="ng-port" data-brief-label="Deliver to"><option selected>Lagos, Nigeria</option><option>Tema, Ghana</option><option>Other West African port</option></select></div>
+<div><label for="ng-product">What goes inside</label><input id="ng-product" type="text" placeholder="e.g. wheat flour, poultry feed" data-brief-label="Contents"></div>
+</div>
+<pre class="bt-preview" data-brief-preview aria-live="polite"></pre>
+<button type="button" class="btn btn-green" data-brief-apply>Add this brief to my quote request</button>
+</div>
+
+<h2>Shipping from India to Lagos and Tema</h2>
+<p>Sacks and bags are packed flat in bales or cartons and shipped by sea from India's west coast. For Nigeria, cargo usually arrives through the Lagos ports at Apapa or Tin Can Island; for Ghana, through Tema. Most buyers work with a local clearing agent to handle customs and delivery. Duties and import requirements can change, so confirm them for your products before you order.</p>
+<p>You can start with a trial order in a shared container, and combine sacks, bags and cartons in one shipment. Our <a href="guides/import-paper-packaging-from-india.html">import guide</a> and <a href="markets/west-south-africa-paper-packaging.html">West &amp; South Africa page</a> have more detail.</p>
+
+<h2>Start your order</h2>
+<p>Africa was Oxy Pack Global's first export market. We make multiwall paper sacks, paper carry bags and corrugated cartons in Gujarat, India and export to buyers in 20+ countries. We are ISO 9001 certified, work with FSC®-certified paper and make samples before bulk production. Use the builder above or the form below. We reply within one business day.</p>
+""",
+        faqs=[
+            ("Do you ship paper sacks to Lagos and Tema?",
+             "Yes. We ship by sea from India's west coast to the main ports in Nigeria and Ghana, including Lagos (Apapa and Tin Can Island) and Tema."),
+            ("How many plies does a 50 kg paper sack need?",
+             "Heavier fills of around 50 kg usually need 3 or 4 plies, depending on the product, filling method and handling. We recommend a construction and confirm it on samples filled with your product."),
+            ("What is the difference between valve and open-mouth sacks?",
+             "Valve sacks are filled through a corner valve and close under the product's weight, suiting automatic filling of powders. Open-mouth sacks are filled from the top and sewn or glued shut, suiting grains, feed and simpler lines."),
+            ("Can you print our brand and product details on sacks?",
+             "Yes. We print sacks and bags by flexo from your artwork, including the product name, net weight and other required details. You approve a printed sample before bulk production."),
+            ("Do you make paper carry bags for supermarkets?",
+             "Yes. We make kraft carry bags with twisted or flat paper handles and SOS grocery bags, plain or printed with your brand."),
+            ("What is the minimum order quantity?",
+             "The MOQ depends on size, material and printing. Share your quantity in the quote form and we confirm the MOQ with your price."),
+        ],
+        related=["multiwall-paper-sacks","kraft-carry-bags","sos-grocery-bags"],
+    ),
+    dict(
+        slug="south-africa-packaging-epr",
+        title="Packaging EPR in South Africa: A Guide for Importers",
+        description="South Africa's packaging EPR rules explained for importers and brands: who is a producer, PROs, fees and reporting, plus how paper packaging fits in.",
+        h1="Packaging EPR in South Africa: A Guide for Importers",
+        intro="South Africa's Extended Producer Responsibility rules make brands and importers responsible for the packaging they put on the market. This guide explains the rules at a high level, what they mean when you import paper packaging, and where to get the details.",
+        read_time=6,
+        date="2026-12-20",
+        body="""
+<h2>What packaging EPR is</h2>
+<p>Extended Producer Responsibility (EPR) means the businesses that put products and packaging on the market help pay for collecting and recycling them. In South Africa, EPR Regulations were published in November 2020 under the National Environmental Management: Waste Act (NEM:WA) and came into force on 5 May 2021. They cover paper and packaging, along with several other product sectors.</p>
+<p>This guide is a plain-English overview, not legal advice. Confirm your obligations with the Department of Forestry, Fisheries and the Environment (DFFE) and your Producer Responsibility Organisation.</p>
+
+<h2>Who counts as a producer</h2>
+<p>Under the regulations, producers broadly include businesses that make, convert, brand or import packaging or packaged goods for the South African market. If you import packaging, or import goods in packaging, you may have obligations. Check the definitions for your business with DFFE or a PRO.</p>
+
+<h2>What producers have to do</h2>
+<ul>
+<li><strong>Register.</strong> Producers register with DFFE.</li>
+<li><strong>Join a scheme.</strong> Most producers join a Producer Responsibility Organisation (PRO) for their packaging type. Some run their own scheme.</li>
+<li><strong>Pay EPR fees.</strong> Fees are generally based on the type and amount of packaging placed on the market.</li>
+<li><strong>Report.</strong> Producers report the packaging they put on the market so that collection and recycling targets can be tracked.</li>
+</ul>
+<p>South Africa also has a compulsory levy on plastic carrier bags, which has encouraged many retailers to offer paper bags.</p>
+
+<h2>How paper packaging fits in</h2>
+<p>Paper and corrugated packaging is widely collected and recycled in South Africa. Packaging that is easy to recycle, such as plain corrugated boxes and paper bags without plastic laminations or windows, is generally simpler to manage under recycling schemes. Ask your PRO how different packaging types are treated in its fees.</p>
+
+<h2>Check your EPR readiness</h2>
+<p>Tick what you already have in place, and tell us about the packaging you need. We can share the material details you need for your reporting. Nothing is sent until you submit the quote form.</p>
+<div class="brief-tool" data-brief-builder data-brief-title="South Africa packaging enquiry (EPR guide)" data-brief-country="South Africa">
+<p class="bt-group-label">EPR steps already in place</p>
+<div class="bt-checks">
+<label for="za-c1"><input id="za-c1" type="checkbox" value="Registered with DFFE" data-brief-label="EPR steps in place"> Registered with DFFE</label>
+<label for="za-c2"><input id="za-c2" type="checkbox" value="Member of a PRO" data-brief-label="EPR steps in place"> Member of a Producer Responsibility Organisation</label>
+<label for="za-c3"><input id="za-c3" type="checkbox" value="Know packaging weights by material" data-brief-label="EPR steps in place"> We know our packaging weights by material</label>
+<label for="za-c4"><input id="za-c4" type="checkbox" value="Reporting packaging placed on market" data-brief-label="EPR steps in place"> We report packaging placed on the market</label>
+</div>
+<div class="bt-grid">
+<div><label for="za-type">Packaging needed</label><select id="za-type" data-brief-label="Packaging needed"><option selected>Corrugated boxes &amp; cartons</option><option>Paper carry bags</option><option>Multiwall paper sacks</option><option>Food service packaging</option><option>Paper protective packaging</option></select></div>
+<div><label for="za-qty">Quantity</label><input id="za-qty" type="text" placeholder="e.g. 20,000 per month" data-brief-label="Quantity"></div>
+<div><label for="za-port">Deliver to</label><select id="za-port" data-brief-label="Deliver to"><option selected>Durban</option><option>Cape Town</option><option>Other</option></select></div>
+<div><label for="za-data">Material data</label><select id="za-data" data-brief-label="Material data"><option selected>Please include material and weight details</option><option>Not needed</option></select></div>
+</div>
+<pre class="bt-preview" data-brief-preview aria-live="polite"></pre>
+<button type="button" class="btn btn-green" data-brief-apply>Add this to my quote request</button>
+</div>
+
+<h2>Sourcing paper packaging from India for South Africa</h2>
+<p>Paper packaging from India ships by sea to Durban and Cape Town. Most importers use a clearing agent for customs and delivery. Duties and requirements can change, so confirm them for your products before you order. For EPR reporting, ask your supplier for the material type and weight of each packaging item. Our <a href="guides/import-paper-packaging-from-india.html">import guide</a> and <a href="markets/west-south-africa-paper-packaging.html">West &amp; South Africa page</a> have more detail.</p>
+
+<h2>Start your enquiry</h2>
+<p>Africa was Oxy Pack Global's first export market. We make corrugated boxes, paper bags, sacks and food packaging in Gujarat, India and export to buyers in 20+ countries. We are ISO 9001 certified, work with FSC®-certified paper and make samples before bulk production. Use the checklist above or the form below. We reply within one business day.</p>
+""",
+        faqs=[
+            ("Does South Africa have packaging EPR?",
+             "Yes. Extended Producer Responsibility Regulations published under the National Environmental Management: Waste Act came into force on 5 May 2021 and cover paper and packaging, among other sectors."),
+            ("Do importers have EPR obligations in South Africa?",
+             "Businesses that import packaging or packaged goods for the South African market can count as producers. Check the definitions and your obligations with DFFE or a Producer Responsibility Organisation."),
+            ("What is a Producer Responsibility Organisation?",
+             "A PRO is an organisation that runs collection and recycling schemes for a packaging type on behalf of its member producers, who pay fees to it."),
+            ("Can you provide material and weight details for EPR reporting?",
+             "Yes. Tell us you need them and we include the material type and weight of each packaging item with your order details."),
+            ("Do you ship to Durban and Cape Town?",
+             "Yes. We ship by sea from India to South African ports including Durban and Cape Town."),
+            ("What is the minimum order quantity?",
+             "The MOQ depends on size, material and printing. Share your quantity in the quote form and we confirm the MOQ with your price."),
+        ],
+        related=["corrugated-export-cartons","kraft-carry-bags","multiwall-paper-sacks"],
+    ),
 ]
